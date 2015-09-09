@@ -1,1 +1,1 @@
-Project founder and main developer: @M1cha
+[Michael Zimmermann](https://github.com/M1cha): Project founder, main developer, Maintainer for Xiaomi MI2 and Motorola Moto E
