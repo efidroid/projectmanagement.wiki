@@ -1,3 +1,4 @@
-Xiaomi MI2(xiaomi/aries): full support
+_**Full Support**:_
 
-Motorola Moto E(motorola/condor): full support
+* _Xiaomi MI2 (aries)_
+* _Motorola Moto E (condor)_
