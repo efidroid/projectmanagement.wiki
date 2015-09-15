@@ -166,6 +166,5 @@ If your boot addresses are forced(oem bootaddresses) you can use the same addres
 * UEFI then uses all memory that Linux would use too(check oem lk_log). It allocates new memory at the top(high addresses) so the boot memory remains unused.
 
 ## Display driver
-this probably is the most complicated part. I can't really say much about it yet because I have two devices only. MDP4 and MDP3(new) should work flawless. You might run into problems if you need a custom command to trigger flushing the framebuffer. MDP5 isn't supported at all yet.
-The way you can get it working is by reading your devicetree, your kernel sources or reverse engineering your stock bootloader.
+this probably is the most complicated part. It should work flawlessly as long as you don't need a custom command to trigger flushing the framebuffer.
 You may want to get in contact with others on [Slack](https://efidroid.appspot.com/) to discuss this.
