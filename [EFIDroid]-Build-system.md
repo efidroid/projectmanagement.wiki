@@ -61,3 +61,5 @@ or
 `export DEVICEID=xiaomi/aries # just once`
 
 `make [TARGET]`
+
+Also, you don't have to add officially supported devices to your manifest because the build system automatically fetches the sources when you try to build a missing device.
