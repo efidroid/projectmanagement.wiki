@@ -60,7 +60,7 @@ kernel64: 0x0000000000080000
 ramdisk: 0x02000000
 tags: 0x01e00000
 ```
-* **oem findbootimages:** This searches for QCOM boot images and prints it's information. example:
+* **oem findbootimages:** This searches for boot images and prints their information. example:
 ```
 found QCOM image on sbl2
 	ID:22(sbl2) version:3
