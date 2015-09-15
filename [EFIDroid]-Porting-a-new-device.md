@@ -153,5 +153,10 @@ If your boot addresses are forced(oem bootaddresses) you can use the same addres
 * don't use the framebuffer address
 * don't use the LK address if address forcing is disabled
 * don't use the kernel/ramdisk/tags address + 44MB
+* check the next section 'Runtime memory layout' for information on the size
 
-## Runtime memory layout
+### Runtime memory layout
+* LK get's loaded(or relocated in case address forcing is enabled) to LK_BASE and is 0x400000(4MB) in size
+* this memory range includes the UEFI payload.(it ends up in the .data section)
+* once LK is loaded, it moves the UEFI payload to (LK_BASE + 0x400000 + 0x800000). These 8MB represent the framebuffer, because usually it's right behind LK. it doesn't matter if it's not because UEFI sees that it's unused then. If you can't use this address for some reason you can manually set 'EDK2_BASE' in your device's config.mk
+* UEFI then uses all memory that Linux would use too(check oem lk_log). It allocates new memory at the top(high addresses) so the boot memory remains unused.
