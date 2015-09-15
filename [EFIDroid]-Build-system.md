@@ -47,3 +47,17 @@ At the  moment it's not possible to use non-project targets as dependencies.
 
 Inside the project's 'CMakeLists.txt' you can link libraries compiled by other cmake projects using the 'importlib' function. call it like 'importlib([PROJECTNAME] [LIBRARYNAME])' where PROJECTNAME is the name of the project that compiled LIBRARYNAME.
 An important thing to note is that you can't use the function before the 'project' command.
+
+
+### Compiling for a device
+When compiling device targets(efk2*, lk*, target_*) you have to tell the build systemm what device you're building for.
+
+You can do that by either inline-defining or exporting the 'DEVICEID' variable. The value of the variable must be '[VENDOR]/[CODENAME]' which matches the directory structure in 'device/'.
+
+`DEVICEID=xiaomi/aries make [TARGET]`
+
+or
+
+`export DEVICEID=xiaomi/aries # just once`
+
+`make [TARGET]`
