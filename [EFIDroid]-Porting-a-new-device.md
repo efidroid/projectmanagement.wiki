@@ -53,6 +53,58 @@ ID	Address              	  Size	Attr	Cat	Domain	Type	Parts
 4:	0x8ff00000-0x90000000	   1MB	rw	sdram	default	boot1	0
 5:	0x88f00000-0x89000000	   1MB	rw	sdram	default	appsbl	0
 ```
+* **oem bootaddresses:** This tells you the hardcoded bootaddresses. says 'from boot image' if they're not forced. example:
+```
+kernel: 0x00008000
+kernel64: 0x0000000000080000
+ramdisk: 0x02000000
+tags: 0x01e00000
+```
+* **oem findbootimages:** This searches for QCOM boot images and prints it's information. example:
+```
+found QCOM image on sbl2
+	ID:22(sbl2) version:3
+	Image: src:00000000 dst:2e000000 sz:0001ffe0
+	Signature: src:2e01ffe0 sz:00000000
+	CERT chain: src:2e01ffe0 sz:00000000
+	code size: 0001ffe0
+found QCOM image on sbl3
+	ID:24(sbl3) version:3
+	Image: src:00000000 dst:8ff00000 sz:0004a15c
+	Signature: src:8ff4a15c sz:00000000
+	CERT chain: src:8ff4a15c sz:00000000
+	code size: 0004a15c
+found QCOM image on rpm
+	ID:23(rpm) version:3
+	Image: src:00000000 dst:00020000 sz:00022280
+	Signature: src:00042280 sz:00000000
+	CERT chain: src:00042280 sz:00000000
+	code size: 00022280
+found QCOM image on tz
+	ID:25(tz) version:3
+	Image: src:00000000 dst:2a000000 sz:00031188
+	Signature: src:2a031188 sz:00000000
+	CERT chain: src:2a031188 sz:00000000
+	code size: 00031188
+found QCOM image on aboot
+	ID:5(appsbl) version:3
+	Image: src:00000000 dst:88f00000 sz:0010fc28
+	Signature: src:8900fc28 sz:00000000
+	CERT chain: src:8900fc28 sz:00000000
+	code size: 0010fc28
+found Android image on boot
+	Kernel: addr:80208000 sz:00713640
+	Ramdisk: addr:82200000 sz:000b6c0e
+	Second: addr:81100000 sz:00000000
+	Tags Addr:80200100, DTB sz:00000000
+	pagesize:2048
+found Android image on recovery
+	Kernel: addr:80208000 sz:00714cc8
+	Ramdisk: addr:82200000 sz:00472c98
+	Second: addr:81100000 sz:00000000
+	Tags Addr:80200100, DTB sz:00000000
+	pagesize:2048
+```
 * **oem lk_log:** This is only available if you added 'DEFINES += WITH_DEBUG_LOG_BUF=1' to your lk_inc.mk (don't do that for production) and shows you the buffered log messages. it shows you important information about the atagparser. example:
 ```
 [0] welcome to lk
@@ -84,7 +136,22 @@ ID	Address              	  Size	Attr	Cat	Domain	Type	Parts
 [490] -- reset --
 [490] -- portchange --
 [660] fastboot: processing commands
-[1230] fastboot: oem help
-[3590] fastboot: oem lk_log
-
 ```
+
+## Choosing your LK_BASE
+Once you've obtained all device information with a nouefi build of LK you can start defining your final LK_BASE. The important information we got from LK is:
+* SDRAM range: 0x80000000-0xffffffff
+* framebuffer: 0x89100000-0x89808000
+* not all RAM is usable(see oem lk_log)
+* stock LK is loaded at 0x88f00000 (see oem findbootimages)
+* kernel get's loaded at 0x80208000, ramdisk at 0x82200000, tags at 0x80200100
+* address forcing is disabled(it's enabled in the example just for reference, oem bootaddresses)
+
+If your boot addresses are forced(oem bootaddresses) you can use the same address as your stock bootloader, otherwise use another address.
+
+**Rules:**
+* don't use the framebuffer address
+* don't use the LK address if address forcing is disabled
+* don't use the kernel/ramdisk/tags address + 44MB
+
+## Runtime memory layout
