@@ -35,7 +35,7 @@ To clean/distclean all targets, run "clean" or "distclean"
 
 ## Makefiles
 ### Device configs
-// TODO: link to porting guide
+See [[EFIDroid] Porting a new device](https://github.com/efidroid/wiki/wiki/%5BEFIDroid%5D-Porting-a-new-device) for more information
 
 ### projects
 When projects provide their own 'CMakeLists.txt' you don't have do worry about anything. If not we're not gonna fork these projects just to add our makefile because EFIDroid's build system is designed to build projects 'from outside' so we can easily update projects using repo manifests and have less maintenance work.
