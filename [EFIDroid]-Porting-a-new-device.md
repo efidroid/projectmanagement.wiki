@@ -1,3 +1,6 @@
+## Important note
+**At the moment, only device with Qualcomm chipsets are supported. If you are a developer with another device AND you got a good way to debug(UART, JTAG, ...) please contact me so we can try to make it work.**
+
 ## Device config
 the device config is located at 'devices/[VENDOR]/[CODENAME]/config.mk' and this is the minimal configuration:
 
