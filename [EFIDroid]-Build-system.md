@@ -54,12 +54,15 @@ When compiling device targets(efk2*, lk*, target_*) you have to tell the build s
 
 You can do that by either inline-defining or exporting the 'DEVICEID' variable. The value of the variable must be '[VENDOR]/[CODENAME]' which matches the directory structure in 'device/'.
 
-`DEVICEID=xiaomi/aries make [TARGET]`
+```
+DEVICEID=xiaomi/aries make [TARGET]
+```
 
 or
 
-`export DEVICEID=xiaomi/aries # just once`
-
-`make [TARGET]`
+```
+export DEVICEID=xiaomi/aries # just once`
+make [TARGET]
+```
 
 Also, you don't have to add officially supported devices to your manifest because the build system automatically fetches the sources when you try to build a missing device.
