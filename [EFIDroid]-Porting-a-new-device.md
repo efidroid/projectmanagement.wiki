@@ -2,15 +2,16 @@
 **At the moment, only device with Qualcomm chipsets are supported. If you are a developer with another device AND you got a good way to debug(UART, JTAG, ...) please contact me so we can try to make it work.**
 
 ## Device config
-the device config is located at 'devices/[VENDOR]/[CODENAME]/config.mk' and this is the minimal configuration:
+the device config is located at 'devices/[VENDOR]/[CODENAME]/config.ini' and this is the minimal configuration:
 
 ```
-DEVICE_NAME := "Xiaomi MI2"
+[variables]
+DEVICE_NAME = Xiaomi MI2
 
-LK_TARGET := msm8960
-LK_BASE   := 0x8a000000
+LK_TARGET   = msm8960
+LK_BASE     = 0x8a000000
 
-LCD_DENSITY := 320
+LCD_DENSITY = 320
 ```
 
 explanation:
