@@ -1,11 +1,12 @@
 ## Directory structure
+* **bootloader/** Base bootloaders
+* **bootloader/lk/[VENDOR]/[CODENAME]/** Device specific LK
+* **bootloader/lk/common/master/** generic LK (default and recommended)
 * **build/** Build system
 * **device/[VENDOR]/[CODENAME]/** Device config
-* **lk/[VENDOR]/[CODENAME]/** Device specific LK
-* **lk/common/master/** generic LK (default and recommended)
+* **modules/** userspace modules
 * **out/** auto generated build directory
 * **prebuilts/** toolchains
-* **projects/** projects that can be compiled for both host and target and usually are used for userspace applications
 * **uefi/edk2/** UEFI main code (Tianocore EDKII)
 * **uefi/edk2packages/** additional EDKII packages
 * **uefi/lkmodules/** additional LK modules
@@ -19,16 +20,10 @@
 * **lk_nouefi:** builds LK without UEFI payload. this binary will boot to fastboot
 * **lk_nouefi_sideload:** same as 'lk_sideload' but without UEFI payload
 
-### Project targets
-Any project located int "projects/[NAME]/" can be built for both host(the build device) and target(the device you're building for).
-
-Valid project types are CMake and autoconf while CMake is the preferred one.
-Please note that the name of the project always is the directory name, not any name you defined in your 'CMakeLists.txt'.
-
-you can build a target using "target_[NAME]" and "host_[NAME]".
+** Type make help to get a full list of targets **
 
 ### cleanup targets
-You can add the clean or distclean suffix to any build target to cleanup a target's build files.
+You can add the clean or distclean suffix to most build target to cleanup a target's build files.
 
 To clean/distclean all targets, run "clean" or "distclean"
 
@@ -37,20 +32,16 @@ To clean/distclean all targets, run "clean" or "distclean"
 ### Device configs
 See [[EFIDroid] Porting a new device](https://github.com/efidroid/wiki/wiki/%5BEFIDroid%5D-Porting-a-new-device) for more information
 
-### projects
+### Modules
 When projects provide their own 'CMakeLists.txt' you don't have do worry about anything. If not we're not gonna fork these projects just to add our makefile because EFIDroid's build system is designed to build projects 'from outside' so we can easily update projects using repo manifests and have less maintenance work.
 
-In that case you can create a directory 'build/projectconfig/[NAME]' where '[NAME]' is the name of the directory in 'projects/'. Inside that directory you can create a 'CMakeLists.txt'. The build system automatically provides the 'EFIDROID_PROJECT_SRC' variable so that's how you have to refer to files and directories inside the project's source code. 'build/projectconfig/[NAME]' is available from the 'CMAKE_SOURCE_DIR' variable.
+In that case you can create a directory 'build/moduleconfigs/[NAME]' where '[NAME]' is the name of the directory in 'modules/'. Inside that directory you can create a 'EFIDroid.ini'. Look at the existing modules for the usage.
 
-Even if the project has a 'CMakeLists.txt' file you may still need to define dependenies on other projects. you can do that by creating a file called 'dependencies' in 'build/projectconfig/[NAME]' where you can add project names separated by any whitespace(tabs, spaces and newlines).
-At the  moment it's not possible to use non-project targets as dependencies.
-
-Inside the project's 'CMakeLists.txt' you can link libraries compiled by other cmake projects using the 'importlib' function. call it like 'importlib([PROJECTNAME] [LIBRARYNAME])' where PROJECTNAME is the name of the project that compiled LIBRARYNAME.
-An important thing to note is that you can't use the function before the 'project' command.
+All CMake modules can use libraries registered to the build system without any additional work.
 
 
 ### Compiling for a device
-When compiling device targets(efk2*, lk*, target_*) you have to tell the build systemm what device you're building for.
+When compiling device targets(edk2*, lk*, target_*) you have to tell the build systemm what device you're building for.
 
 You can do that by either inline-defining or exporting the 'DEVICEID' variable. The value of the variable must be '[VENDOR]/[CODENAME]' which matches the directory structure in 'device/'.
 
