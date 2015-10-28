@@ -1,6 +1,6 @@
 * [EDK II](https://github.com/efidroid/edk2)
 * [CM Roomservice](https://github.com/efidroid/build/blob/master/tools/roomservice.py)
-* [LK](https://github.com/efidroid/bootloader_lk): [[LK] Merge status](https://github.com/efidroid/projectmanagement/wiki/%5BLK%5D-Merge-status)
+* [LK](https://github.com/efidroid/bootloader_lk): See [[LK] Merge status](https://github.com/efidroid/projectmanagement/wiki/%5BLK%5D-Merge-status)
 * [EDK II IniLib](https://github.com/efidroid/uefi_edk2packages_EFIDroidPkg/tree/master/Library/IniLib)
 * [EDK II Freetype2Lib](https://github.com/efidroid/uefi_edk2packages_EFIDroidPkg/tree/master/Library/Freetype2Lib)
 * [EDK II DecompressLib](https://github.com/efidroid/uefi_edk2packages_EFIDroidPkg/tree/master/Library/DecompressLib)
