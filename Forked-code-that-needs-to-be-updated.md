@@ -1,0 +1,11 @@
+* [EDK II](https://github.com/efidroid/edk2)
+* [CM Roomservice](https://github.com/efidroid/build/blob/master/tools/roomservice.py)
+* [LK](https://github.com/efidroid/bootloader_lk)
+* [EDK II IniLib](https://github.com/efidroid/uefi_edk2packages_EFIDroidPkg/tree/master/Library/IniLib)
+* [EDK II Freetype2Lib](https://github.com/efidroid/uefi_edk2packages_EFIDroidPkg/tree/master/Library/Freetype2Lib)
+* [EDK II DecompressLib](https://github.com/efidroid/uefi_edk2packages_EFIDroidPkg/tree/master/Library/DecompressLib)
+* [EDK II LittleKernelPkg](https://github.com/efidroid/uefi_edk2packages_LittleKernelPkg): Several copied Libs from ArmPlatformPkg and OvmfPkg
+* [U-Boot](https://github.com/efidroid/bootloader_uboot)
+* [libtracy](https://github.com/efidroid/modules_tracy)
+* [EDK II GrubFsPkg](https://github.com/efidroid/uefi_edk2packages_GrubFSPkg)
+* [mkbootimg](https://github.com/efidroid/modules_mkbootimg)
