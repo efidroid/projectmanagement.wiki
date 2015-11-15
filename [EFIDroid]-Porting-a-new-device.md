@@ -29,7 +29,7 @@ DISPLAY_2NDSTAGE := 1
 ```
 explanation:
 * **EMMC_BOOT:** this enables the eMMC driver. Most devices need this.
-* **DISPLAY_2NDSTAGE:** this enabled the 2ndstage LCD driver which relies on the stock bootloader's initialization. This is the recommended setting if the previous bootloader didn't disabled the screen because it speeds up boot.
+* **DISPLAY_2NDSTAGE:** this enables the 2ndstage LCD driver which relies on the stock bootloader's initialization. This is the recommended setting if the previous bootloader didn't disable the screen because it speeds up boot.
 
 ## NOUEFI build
 I recommend building a nouefi build first using the Linux kernel address(--base + 0x8000 of the mkbootimg command) using 'make lk_nouefi_sideload'. This builds a pure LK sideload image which you can use to test if LK works correctly and also allows you to read some important device information you'll need later on.
