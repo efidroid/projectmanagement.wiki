@@ -4,5 +4,6 @@
 * No patching of recovery is necessary.
 
 ## Disadvantages
-* Developers need more skills to add support for a new device, and for old devices much more.
-* No Touchscreen support.
+* Developers need more skills to add support for a new device
+* Currently, only Qualcomm devices are supported
+* No Touchscreen support
