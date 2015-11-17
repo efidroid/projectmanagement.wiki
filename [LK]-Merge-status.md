@@ -2,7 +2,7 @@ LK is based on the CAF master branch and aims to support all devices.
 Changes from the release tags of all supported devices are pulled in.
 
 ## Current code status
-master: 53083be115dbef0e5a8df847ec5fdf6bd14628aa
+master: b1827d40e6489710d4e71d76ca28e88126bb1033
 
 msm7627a: M76XXUSNSKTLYA4145
 
