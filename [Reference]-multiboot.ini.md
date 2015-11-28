@@ -21,4 +21,4 @@ modem    = modem.img     # file or directory
 ```
 
 # Notes
-* The partition files must end with '.img' if they're files because that's the way to tell EFIDroid to use a file instead of a bind-mount
+* The partition files must end with '.img' if they're files because that's the way to tell EFIDroid to use a partition image instead of a bind-mount
