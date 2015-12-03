@@ -7,6 +7,7 @@
 * **modules/** userspace modules
 * **out/** auto generated build directory
 * **prebuilts/** toolchains
+* **uefi/apps/** UEFI Apps
 * **uefi/edk2/** UEFI main code (Tianocore EDKII)
 * **uefi/edk2packages/** additional EDKII packages
 * **uefi/lkmodules/** additional LK modules
