@@ -24,7 +24,7 @@ explanation:
 * **LCD_DENSITY:** your device's lcd density. you can obtain this value from the 'ro.sf.lcd_density' field of your device's build.prop.
 
 Other, optional variables:
-* **LK_BASE:** the address to compile LK for. In LK terms this is the MEMBASE. Please note, that android boot images have a header of 0x8000 in size and get loaded just before the LK_BASE. That means that you can't put LK at 0x0 (or another address where (LK_BASE - 0x8000) is in use).
+* **LK_BASE:** the address to compile LK for. In LK terms this is the MEMBASE. Please note, that android boot images have a [header](https://github.com/android/platform_system_core/blob/master/mkbootimg/bootimg.h) of 0x8000 in size and get loaded just before the LK_BASE. That means that you can't put LK at 0x0 (or another address where (LK_BASE - 0x8000) is in use).
 * **BOOTIMG_DT:** value for --dt of mkbootimg.
 * **BOOTIMG_PAGESIZE:** value for --pagesize of mkbootimg.
 * **BOOTIMG_ADDITIONAL_ARGS:** additional mkbootimg arguments
