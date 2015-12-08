@@ -8,17 +8,26 @@ the device config is located at 'devices/[VENDOR]/[CODENAME]/config.ini' and thi
 [variables]
 DEVICE_NAME = Xiaomi MI2
 
-LK_TARGET   = msm8960
-LK_BASE     = 0x8a000000
+LK_TARGET    = msm8960
+EDK2_BASE    = 0x90000000
+
+BOOTIMG_BASE     = 0x80200000
 
 LCD_DENSITY = 320
 ```
 
 explanation:
-* **DEVICE_NAME:** String name of the device. This will be used for future OTA builds or device-info screens
+* **DEVICE_NAME:** Display name of the device. This will be used for future OTA builds or device-info screens
 * **LK_TARGET:** target LK project to build. This usually matches the SOC name. Check [the sourcecode](https://github.com/efidroid/lk/tree/master/project) for a list of supported targets.
-* **LK_BASE:** the address to compile LK for. In LK terms this is the MEMBASE. Please note, that android boot images have a header of 0x8000 in size and get loaded just before the LK_BASE. That means that you can't put LK at 0x0 (or another address where (LK_BASE - 0x8000) is in use).
+* **EDK2_BASE:** loading address of UEFI. This usually matches the SCRATCH_ADDR variable which u can find in bootloader/lk/common/master/target/[TARGET]/rules.mk
+* **BOOTIMG_BASE:** the initial loading address of LK, this should match the address you use for your android boot images
 * **LCD_DENSITY:** your device's lcd density. you can obtain this value from the 'ro.sf.lcd_density' field of your device's build.prop.
+
+Other, optional variables:
+* **LK_BASE:** the address to compile LK for. In LK terms this is the MEMBASE. Please note, that android boot images have a header of 0x8000 in size and get loaded just before the LK_BASE. That means that you can't put LK at 0x0 (or another address where (LK_BASE - 0x8000) is in use).
+* **BOOTIMG_DT:** value for --dt of mkbootimg.
+* **BOOTIMG_PAGESIZE:** value for --pagesize of mkbootimg.
+* **BOOTIMG_ADDITIONAL_ARGS:** additional mkbootimg arguments
 
 ## lk_inc.mk
 This optional file gets included from LK's build system and allows you to set or overwrite some configs.
@@ -151,19 +160,17 @@ Once you've obtained all device information with a nouefi build of LK you can st
 * kernel get's loaded at 0x80208000, ramdisk at 0x82200000, tags at 0x80200100
 * address forcing is disabled(it's enabled in the example just for reference, oem bootaddresses)
 
-If your boot addresses are forced(oem bootaddresses) you can use the same address as your stock bootloader, otherwise use another address.
+If available you should use the same address as your stock bootloader.
 
 **Rules:**
 * don't use the framebuffer address
-* don't use the LK address if address forcing is disabled
 * don't use the kernel/ramdisk/tags address + 44MB
 * check the next section 'Runtime memory layout' for information on the size
 
 ### Runtime memory layout
-* LK get's loaded(or relocated in case address forcing is enabled) to LK_BASE and is 0x400000(4MB) in size
-* this memory range includes the UEFI payload.(it ends up in the .data section)
-* once LK is loaded, it moves the UEFI payload to (LK_BASE + 0x400000 + 0x800000). These 8MB represent the framebuffer, because usually it's right behind LK. it doesn't matter if it's not because UEFI sees that it's unused then. If you can't use this address for some reason you can manually set 'EDK2_BASE' in your device's config.mk
-* on initialization UEFI only has access to the memory range EDK2_BASE - (EDK_BASE+0x01000000). Later it uses the whole RAM when it got the mapping from the LKApi. Please take care of these 16MB when choosing your base address.
+* LK get's loaded to BOOTIMG_BASE and later relocated to LK_BASE and is 0x100000(1MB) in size
+* once LK is loaded, it moves the UEFI payload to EDK2_BASE.
+* on initialization UEFI only has access to the memory range EDK2_BASE -> (EDK_BASE+0x01000000). Later it uses the whole RAM when it got the mapping from the LKApi. Please take care of these 16MB when choosing your base address.
 * UEFI then uses all memory that Linux would use too(check oem lk_log). It allocates new memory at the top(high addresses) so the boot memory remains unused.
 
 ## Display driver
