@@ -42,7 +42,7 @@ All CMake modules can use libraries registered to the build system without any a
 
 
 ### Compiling for a device
-When compiling device targets(edk2*, lk*, target_*) you have to tell the build systemm what device you're building for.
+When compiling device targets(edk2*, lk*, target_*) you have to tell the build system what device you're building for.
 
 You can do that by either inline-defining or exporting the 'DEVICEID' variable. The value of the variable must be '[VENDOR]/[CODENAME]' which matches the directory structure in 'device/'.
 
