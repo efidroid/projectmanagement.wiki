@@ -9,4 +9,4 @@ Then to sync up:
 
     repo sync
 
-Please see the [Build system](https://github.com/efidroid/projectmanagement/wiki/%5BEFIDroid%5D-Build-system) for building instructions.
+Please see [Build system](https://github.com/efidroid/projectmanagement/wiki/%5BEFIDroid%5D-Build-system) for building instructions.
