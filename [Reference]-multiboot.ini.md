@@ -8,7 +8,7 @@ protect_core = true            # optional boolean, prevents access to non-androi
 [replacements]
 kernel  = kernel.img  # optional file
 ramdisk = ramdisk.img # optional file
-dtb     = dt.img      # optional file
+dt      = dt.img      # optional file
 cmdline = androidboot.serialno=ABCDEFGH # optional string
 
 [partitions]
