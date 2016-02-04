@@ -25,4 +25,19 @@ common variables:
 * **DISPLAY_2NDSTAGE:** this enables the 2ndstage LCD driver which relies on the stock bootloader's initialization. This is the recommended setting if the previous bootloader didn't disable the screen because it speeds up the boot process.
 * **DEFINES += WITH_DEBUG_UART=1:** enable UART
 
-## 
+## fstab.multiboot
+this fstab can NOT be just copied from android. it's used in many stages of the boot process to gather specific partition information.
+example:
+```
+/dev/block/platform/msm_sdcc.1/by-name/system       /system         auto    defaults multiboot
+/dev/block/platform/msm_sdcc.1/by-name/cache        /cache          auto    defaults multiboot
+/dev/block/platform/msm_sdcc.1/by-name/userdata     /data           auto    defaults multiboot,esp=datamedia
+/dev/block/platform/msm_sdcc.1/by-name/boot         /boot           emmc    defaults multiboot,uefi,nvvars
+/dev/block/platform/msm_sdcc.1/by-name/recovery     /recovery       emmc    defaults uefi
+/dev/block/platform/msm_sdcc.1/by-name/modem        /firmware       emmc    defaults multiboot
+```
+
+* the column for mount options is not used and should always be 'defaults'
+* for partitions with a filesystem use 'auto', 'emmc' otherwise.
+* you have to set the flag 'uefi' to both the boot and recovery partitions
+* you have to select a esp partition/directory. this has to be a directory that doesn't get wiped from recovery mode, i.e. /data/media
