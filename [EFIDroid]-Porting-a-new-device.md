@@ -175,4 +175,4 @@ If available you should use the same address as your stock bootloader.
 
 ## Display driver
 this probably is the most complicated part. It should work flawlessly as long as you don't need a custom command to trigger flushing the framebuffer.
-You may want to get in contact with others on [Slack](https://efidroid.appspot.com/) to discuss this.
+You may want to get in contact with others on [Slack](http://join-efidroid.rhcloud.com/) to discuss this.
