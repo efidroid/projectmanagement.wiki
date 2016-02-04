@@ -2,6 +2,17 @@
 **At the moment, only device with Qualcomm chipsets are supported. If you are a developer with another device AND you got a good way to debug(UART, JTAG, ...) please contact me so we can try to make it work.**
 
 ## Device config
+Semi-auto created device configs based off of your devices stock boot.img can be used to set up everything from memory offsets, to device tree support (note only 32 bit devicetree support, x64 support will be added).
+
+There will be a few things that you will still need to specify, such as platform and screen density.
+
+initial creation from an existing boot.img or recovery.img
+./build/tools/create_device /path/to/boot.img
+
+this creates a compatible tree to allow u to make your device boot but with some parameters missing.
+If you can compile the target lk_nouefi_sideload and it boots: 
+run the following command to finalize the config:
+build/tools/finalize_device devices/[VENDOR]/[CODENAME]
 the device config is located at 'devices/[VENDOR]/[CODENAME]/config.ini' and this is the minimal configuration:
 
 ```
