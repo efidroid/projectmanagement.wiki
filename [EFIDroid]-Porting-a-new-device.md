@@ -1,12 +1,12 @@
 ## Important note
-**At the moment, only device with Qualcomm chipsets are supported. If you are a developer with another device AND you got a good way to debug(UART, JTAG, ...) please contact me so we can try to make it work.**
+**At the moment, only devices with Qualcomm chipsets are supported. If you are a developer with another device AND you got a good way to debug(UART, JTAG, ...) please contact me so we can try to make it work.**
 
 ## Generating the initial device tree
-You can automatically generate a basic device config from an existing Android or Recovery boot image from your device. If your device doesn't support boot.img's please get in contact with us because there are more things to fix than this then.
+You can automatically generate a basic device config from an existing Android or Recovery boot image of your device. If your device doesn't support boot.img's please get in contact with me because there are more things to fix then.
 ```
 ./build/tools/create_device /path/to/boot.img
 ```
-This commands asks for a few information you'll have to enter then.
+This command asks for a few information you'll have to enter then.
 
 ## Compile NOUEFI variant of LK
 Now you can build LK with the following command:
@@ -15,9 +15,9 @@ DEVICEID=[vendor]/[codename] make -jX lk_nouefi_sideload
 ```
 
 ## boot NOUEFI LK
-the previous command should produce a file called out/target/[vendor]/[codename]/lk_nouefi_sideload.img which you can either flash or 'fastboot boot' to you device.
+the previous command should produce a file called out/target/[vendor]/[codename]/lk_nouefi_sideload.img which you can either flash or 'fastboot boot' to your device.
 
-if everything went well you'll have you device in a custom fastboot state.
+if everything went well you'll have your device in a custom fastboot state.
 
 ## update loading addresses
 while your device is booted in NOUEFI mode and connected to your computer you can run the following command to do so:
