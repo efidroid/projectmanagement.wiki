@@ -9,4 +9,7 @@ Then to sync up:
 
     repo sync
 
+The EFIDroid will require "device-tree-compiler" to make images.
+Use apt-get or something like this to install.
+
 Please see [Build system](https://github.com/efidroid/projectmanagement/wiki/%5BEFIDroid%5D-Build-system) for building instructions.
