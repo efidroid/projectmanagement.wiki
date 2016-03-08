@@ -2,22 +2,21 @@
 [config]
 name         = ROMNAME
 description  = ROM DESCRIPTION
-protect_core = true            # optional boolean, prevents access to non-android partitions
+type         = android
 
 # optional
 [replacements]
-kernel  = kernel.img  # optional file
-ramdisk = ramdisk.img # optional file
-dt      = dt.img      # optional file
-cmdline = androidboot.serialno=ABCDEFGH # optional string
+kernel  = kernel.img
+ramdisk = ramdisk.img
+dt      = dt.img
+cmdline = androidboot.serialno=ABCDEFGH
 
 [partitions]
-boot     = boot.img      # file
-recovery = recovery.img  # optional file
-system   = system.dyn    # file or directory
-data     = data          # file or directory
-cache    = cache         # file or directory
-modem    = modem.img     # file or directory
+boot     = boot.img
+system   = system.dyn
+data     = data
+cache    = cache
+modem    = modem.img
 ```
 
 # Notes
