@@ -1,14 +1,27 @@
 [Qualcomm fork of LK (Little Kernel)](https://codeaurora.org/cgit/quic/la/kernel/lk)
+
 [Tianocode EDK II](https://github.com/tianocore/edk2)
+
 [lns](http://tartarus.org/~simon-git/gitweb/?p=lns.git)
+
 [roomservice](https://github.com/CyanogenMod/android_build/blob/cm-13.0/tools/roomservice.py)
+
 [a few lines of AOSP's makefiles](https://android.googlesource.com/platform/build)
+
 [parts of AOSP's bionic](https://android.googlesource.com/platform/bionic)
+
 [parts of AOSP's system/core](https://android.googlesource.com/platform/system/core)
+
 [parts of AOSP's recovery](https://android.googlesource.com/platform/bootable/recovery)
+
 [DynFileFS](http://ftp.slax.org/Slax-7.x-development/sources/Slax-7.0-sources/DynFileFS)
+
 [sepolicy-inject](https://github.com/xmikos/setools-android/tree/master/jni/sepolicy-inject
+
 [libaroma](https://github.com/aromadev/libaroma)
+
 [Linux kernel decompressors](https://github.com/torvalds/linux/tree/master/lib)
+
 [dosfstools](https://github.com/dosfstools/dosfstools)
+
 [libpng](https://android.googlesource.com/platform/external/libpng)
