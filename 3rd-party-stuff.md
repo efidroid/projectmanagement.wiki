@@ -25,3 +25,12 @@
 [dosfstools](https://github.com/dosfstools/dosfstools)
 
 [libpng](https://android.googlesource.com/platform/external/libpng)
+
+[freetype2](http://git.savannah.gnu.org/cgit/freetype/freetype2.git)
+
+[jpeg](https://android.googlesource.com/platform/external/jpeg)
+
+[squirrel](https://github.com/albertodemichelis/squirrel)
+
+[zlib](https://android.googlesource.com/platform/external/zlib/)
+
