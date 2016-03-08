@@ -16,7 +16,7 @@
 
 [DynFileFS](http://ftp.slax.org/Slax-7.x-development/sources/Slax-7.0-sources/DynFileFS)
 
-[sepolicy-inject](https://github.com/xmikos/setools-android/tree/master/jni/sepolicy-inject
+[sepolicy-inject](https://github.com/xmikos/setools-android/tree/master/jni/sepolicy-inject)
 
 [libaroma](https://github.com/aromadev/libaroma)
 
