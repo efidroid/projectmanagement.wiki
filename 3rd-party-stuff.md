@@ -1,3 +1,4 @@
+# Code
 [Qualcomm fork of LK (Little Kernel)](https://codeaurora.org/cgit/quic/la/kernel/lk)
 
 [Tianocode EDK II](https://github.com/tianocore/edk2)
@@ -32,5 +33,30 @@
 
 [squirrel](https://github.com/albertodemichelis/squirrel)
 
-[zlib](https://android.googlesource.com/platform/external/zlib/)
+[zlib](https://android.googlesource.com/platform/external/zlib)
 
+[GrubFs](https://github.com/Clover-EFI-Bootloader/clover/commits/master/GrubFS)
+
+[dtbtool](https://github.com/CyanogenMod/android_device_qcom_common/tree/cm-13.0/dtbtool)
+
+[tracy](https://github.com/MerlijnWajer/tracy)
+
+[util-linux](https://git.kernel.org/cgit/utils/util-linux/util-linux.git)
+
+[busybox](https://git.busybox.net/busybox)
+
+[selinux](https://github.com/SELinuxProject/selinux)
+
+[inih](https://github.com/benhoyt/inih)
+
+[e2fsprogs](http://git.kernel.org/cgit/fs/ext2/e2fsprogs.git)
+
+[f2fs-tools](http://git.kernel.org/cgit/linux/kernel/git/jaegeuk/f2fs-tools.git)
+
+[libfuse](https://github.com/libfuse/libfuse)
+
+# fonts
+[Roboto](https://github.com/google/fonts/tree/master/apache/roboto)
+
+# toolchains
+[Linaro](https://releases.linaro.org/components/toolchain/binaries)
