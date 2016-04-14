@@ -58,3 +58,19 @@ make [TARGET]
 ```
 
 Also, you don't have to add officially supported devices to your manifest because the build system automatically fetches the sources when you try to build a missing device.
+
+
+## envsetup
+to add some useful tools to your shell instance, run this command:
+```
+. build/envsetup.sh
+```
+
+### croot
+this gets you back to the root directory of the build tree
+
+### mkefidroid
+this lets you initiate a build from any directory
+
+### lunch
+this sets up the DEVICEID and BUILDTYPE environment variables so you don't have to type them every time you want to build
