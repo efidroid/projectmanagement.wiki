@@ -5,6 +5,5 @@
 * [EDK II GrubFsPkg](https://github.com/efidroid/uefi_edk2packages_GrubFSPkg)
 * [CM Roomservice](https://github.com/efidroid/build/blob/master/tools/roomservice.py)
 * [LK](https://github.com/efidroid/bootloader_lk): See [[LK] Merge status](https://github.com/efidroid/projectmanagement/wiki/%5BLK%5D-Merge-status)
-* [U-Boot](https://github.com/efidroid/bootloader_uboot)
-* [libtracy](https://github.com/efidroid/modules_tracy)
+* [tracy](https://github.com/efidroid/modules_tracy)
 * [mkbootimg](https://github.com/efidroid/modules_mkbootimg)
