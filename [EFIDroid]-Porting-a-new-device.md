@@ -13,7 +13,7 @@ Now you can build LK with the following command:
 ```
 DEVICEID=[vendor]/[codename] make -jX lk_nouefi_sideload
 ```
-The "X" stands for the number of jobs. A good values to use is the number of cores of your processor.
+The "X" stands for the number of jobs. A good value to use is the number of cores of your processor. (including virtual ones if you have Hyperthreading enabled).
 
 ## boot NOUEFI LK
 the previous command should produce a file called out/target/[vendor]/[codename]/lk_nouefi_sideload.img which you can either flash or 'fastboot boot' to your device.
