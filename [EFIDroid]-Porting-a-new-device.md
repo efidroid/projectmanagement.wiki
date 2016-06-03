@@ -13,7 +13,7 @@ Now you can build LK with the following command:
 ```
 DEVICEID=[vendor]/[codename] make -jX lk_nouefi_sideload
 ```
-The "X" means the number of jobs, typically is used the number of processors present on your machine.
+The "X" stands for the number of jobs. A good values to use is the number of cores of your processor.
 
 ## boot NOUEFI LK
 the previous command should produce a file called out/target/[vendor]/[codename]/lk_nouefi_sideload.img which you can either flash or 'fastboot boot' to your device.
@@ -38,6 +38,6 @@ DEVICEID=[vendor]/[codename] make -jX lk_sideload
 ```
 
 ## boot UEFI
-the previous command should produce a file called out/target/[vendor]/[codename]/lk_sideload.img which you can either flash or 'fastboot boot' to you device.
+the previous command should produce a file called out/target/[vendor]/[codename]/lk_sideload.img which you can either flash or 'fastboot boot' to your device.
 
 if everything went well you'll see the UEFI UI and you're done porting.
