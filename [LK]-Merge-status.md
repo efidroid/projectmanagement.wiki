@@ -1,4 +1,4 @@
-LK is based on the CAF LA.BF64.1.2.2_rb4.22 branch and aims to support all devices.
+LK is based on the CAF LA.BF64.1.2.2_rb4.40 branch and aims to support all devices.
 Changes from the release tags of all supported devices are pulled in.
 
 msm7627a: M76XXUSNSKTLYA4145
