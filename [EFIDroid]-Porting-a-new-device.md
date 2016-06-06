@@ -41,3 +41,7 @@ DEVICEID=[vendor]/[codename] make -jX lk_sideload
 the previous command should produce a file called out/target/[vendor]/[codename]/lk_sideload.img which you can either flash or 'fastboot boot' to your device.
 
 if everything went well you'll see the UEFI UI and you're done porting.
+
+
+## Stability test
+go through the [stability checklist](https://github.com/efidroid/projectmanagement/wiki/%5BEFIDroid%5D-Device-port-stability-checklist)
