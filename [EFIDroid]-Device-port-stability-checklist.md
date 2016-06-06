@@ -4,4 +4,4 @@
 - [ ] does UEFI apply the correct FDT patches? (use build/tools/diffatags)
 - [ ] do stock ROM's boot?(they can use custom image formats)
 - [ ] does UEFI recognize the SDcard?
-- [ ] does UEFI recognize the SDcard from a cold boot?
+- [ ] does UEFI recognize the SDcard when booting from a power-off state?
