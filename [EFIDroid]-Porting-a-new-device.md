@@ -24,7 +24,7 @@ if everything went well you'll have your device in a custom fastboot state.
 while your device is booted in NOUEFI mode and connected to your computer you can run the following command to do so:
 
 ```
-build/tools/finalize_device devices/[VENDOR]/[CODENAME]
+build/tools/finalize_device device/[VENDOR]/[CODENAME]
 ```
 
 ## Display driver
