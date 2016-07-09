@@ -70,7 +70,7 @@ with a space after dot
 ```
 lunch
 ```
-### choose the device you want to build
+input the device id you choose
 ```
 root@sn-WorkStation:/mokee/efidroid# lunch
 Device name: 
