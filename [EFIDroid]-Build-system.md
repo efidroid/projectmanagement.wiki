@@ -41,7 +41,7 @@ In that case you can create a directory 'build/moduleconfigs/[NAME]' where '[NAM
 All CMake modules can use libraries registered to the build system without any additional work.
 
 
-### Compiling for a device
+### Compiling for a device (Method one)
 When compiling device targets(edk2*, lk*, target_*) you have to tell the build system what device you're building for.
 
 You can do that by either inline-defining or exporting the 'DEVICEID' variable. The value of the variable must be '[VENDOR]/[CODENAME]' which matches the directory structure in 'device/'.
@@ -56,15 +56,50 @@ or
 export DEVICEID=xiaomi/aries # just once`
 make [TARGET]
 ```
+--------------------------------------------------------------------
 
-Also, you don't have to add officially supported devices to your manifest because the build system automatically fetches the sources when you try to build a missing device.
-
-
-## envsetup
+## Compile for you device (Method two)
 to add some useful tools to your shell instance, run this command:
+
+with a space after dot
 ```
 . build/envsetup.sh
 ```
+
+## choose which devcie you want to build
+```
+lunch
+```
+### choose the device you want to build
+```
+root@sn-WorkStation:/mokee/efidroid# lunch
+Device name: 
+1) lge/hammerheadcaf
+2) xiaomi/aries
+3) xiaomi/cranco
+4) CUSTOM
+> 
+```
+### choose you build type 
+    it support `release,debug,userdebug`
+```
+build type: 
+1) RELEASE
+2) DEBUG
+3) USERDEBUG
+> 
+```
+
+## build the lk_sideload or lk_nouefi_sideload for you device
+```
+make lk_sideload
+```
+or
+
+```
+make lk_nouefi_sideload
+```
+-----------------------------------------------------------------------
 
 ### croot
 this gets you back to the root directory of the build tree
