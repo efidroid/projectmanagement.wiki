@@ -61,9 +61,8 @@ make [TARGET]
 ## Compile for you device (Method two)
 to add some useful tools to your shell instance, run this command:
 
-with a space after dot
 ```
-. build/envsetup.sh
+source build/envsetup.sh
 ```
 
 ## choose which devcie you want to build
