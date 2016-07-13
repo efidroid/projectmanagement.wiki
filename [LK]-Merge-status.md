@@ -1,3 +1,4 @@
+# common/LA.BF64
 LK is based on the CAF LA.BF64.1.2.2_rb4.40 branch and aims to support all devices.
 Changes from the release tags of all supported devices are pulled in.
 
@@ -17,3 +18,7 @@ msm8974: LA.BF.1.1.1-04310-8x74.0
 ## Notes
 `I didn't pick the commit '0ce96e9 target: msm8226: update dsi pll lock sequence'`
 `It seems to be for 8226 and the 8226 branch doesn't have this commit.`
+
+# qcom/LA.BR
+
+base: LA.BR.1.3.4-06410-8976.0
