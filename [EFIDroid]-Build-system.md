@@ -52,14 +52,14 @@ make [TARGET]
 ```
 --------------------------------------------------------------------
 
-## Compile for a device (Method two)
+### Compile for a device (Method two)
 to add some useful tools to your shell instance, run this command:
 
 ```
 source build/envsetup.sh
 ```
 
-## choose which devcie you want to build
+run lunch to prepare your build
 ```
 lunch
 ```
@@ -73,7 +73,7 @@ Device name:
 4) CUSTOM
 > 
 ```
-### choose a build type 
+choose a build type 
 ```
 build type: 
 1) RELEASE
