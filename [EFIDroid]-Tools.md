@@ -9,6 +9,8 @@ this can be used instead of fastboot(which actually is used by this tool in the 
 
 one of the best features is that fastbootwrapper removes the '(bootloader)' prefix and doesn't limit the maximum line length which improves readability.
 
+See [fastboot commands](https://github.com/efidroid/projectmanagement/wiki/%5BEFIDroid%5D-fastboot-commands) for a list of commands provided by EFIDroid.
+
 # guidgen
 generates UEFI GUID's in 4 different formats
 
