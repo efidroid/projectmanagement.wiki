@@ -34,60 +34,26 @@ In this case you can create a directory 'build/moduleconfigs/[NAME]' where '[NAM
 
 All CMake modules can use libraries registered to the build system without any additional work.
 
-
-### Compiling for a device (Method one)
-When compiling device targets(edk2*, lk*, target_*) you have to tell the build system what device you're building for.
-
-You can do that by either inline-defining or exporting the 'DEVICEID' variable. The value of the variable must be '[VENDOR]/[CODENAME]' which matches the directory structure in 'device/'.
-
-```
-DEVICEID=xiaomi/aries make [TARGET]
-```
-
-or
-
-```
-export DEVICEID=xiaomi/aries # just once`
-make [TARGET]
-```
---------------------------------------------------------------------
-
-### Compile for a device (Method two)
-to add some useful tools to your shell instance, run this command:
+### Compiling for a device
+first, setup your environment:
 
 ```
 source build/envsetup.sh
 ```
 
-run lunch to prepare your build
+then run lunch to select your device and buildtype
 ```
 lunch
 ```
-type the number of the device you want to build for
-```
-$ lunch
-Device name: 
-1) lge/hammerheadcaf
-2) xiaomi/aries
-3) xiaomi/cranco
-4) CUSTOM
-> 
-```
-choose a build type 
-```
-build type: 
-1) RELEASE
-2) DEBUG
-3) USERDEBUG
-> 
-```
------------------------------------------------------------------------
 
-### croot
+### build commands
+after sourcing 'build/envsetup.sh' you have a few extra tools for building:
+
+#### croot
 this gets you back to the root directory of the build tree
 
-### mkefidroid
+#### mkefidroid
 this lets you initiate a build from any directory
 
-### lunch
+#### lunch
 this sets up the DEVICEID and BUILDTYPE environment variables so you don't have to type them every time you want to build
