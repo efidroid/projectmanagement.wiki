@@ -10,7 +10,7 @@ Even though this file uses Android's default fstab format it's not used by linux
 write fstab entries for all partitions which need to participate in the boot process. these are multiboot, nvvars and uefi partitions. read the following sections for more info
 
 ## flag: multiboot
-Partitions with this flag will be redirected to multiboot installations. That means that you have to at least mark /system /cache and /data as multiboot. It's recommended to mark your modem/firmware partition as multiboot too so different ROM's can use different firmware versions.
+Partitions with this flag will be redirected to multiboot installations. This means that you have to at least mark /system /cache and /data as multiboot. It's recommended to mark your modem/firmware partition as multiboot too so different ROM's can use different firmware versions.
 
 ## flag: uefi
 UEFI gets installed to all partitions with this flag. These should be /boot AND /recovery, so UEFI gets loaded in any case and can handle all boot requests.
