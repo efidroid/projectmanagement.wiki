@@ -75,3 +75,15 @@ if 0, Subtype of z will be used
 * uint32_t board_foundry_id(void); = board.foundry_id
 * uint8_t board_pmic_info(struct board_pmic_data *, uint8_t num_ent); = board.pmic_info[i]
 * uint32_t board_pmic_target(uint8_t num_ent); = board.pmic_info[num_ent].pmic_target
+
+
+# Matching devicetree against board data
+
+## exact
+* dt->platform_id->msm_id == board_platform_id()->msm_id
+* dt->variant_id->hw_platform == board_hardware_id()
+* dt->board_hw_subtype->subtype == board_hardware_subtype()
+* dt->board_hw_subtype->DDR == target_get_hlos_subtype()->DDR
+* dt->soc_rev == board_soc_version()
+* dt->variant_id->major,minor == board_target_id()->major,minor
+* dt->pmic_rev[i]->major,minor == board_pmic_target(i)->major,minor
