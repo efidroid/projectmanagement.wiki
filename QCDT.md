@@ -30,7 +30,7 @@ foundry-id = 0.
 * Bits 0-7 = Platform hardware CDP/MTP (hw_platform)
 * Bits 8-15 = Platform minor version
 * Bits 16-23 = Platform major version
-* Bits 24-31 = Subtype (platform_subtype)
+* Bits 24-31 = Subtype (platform_subtype / board_hw_subtype)
 
 ### y' = ID for platform subtype (platform_subtype) (assumed zero if absent)
 if 0, Subtype of z will be used
