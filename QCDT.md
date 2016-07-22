@@ -35,6 +35,13 @@ foundry-id = 0.
 ### y' = ID for platform subtype (platform_subtype) (assumed zero if absent)
 * if 0, Subtype of z will be used
 
+### pmic1-4
+* Bits 0-7 = PMIC_MODEL
+* Bits 8-15 = Minor version
+* Bits 16-23 = Major version
+* Bits 24-31 = Unused
+
+
 # Board Data (SMEM)
 
 ## LK generic board struct
@@ -46,11 +53,5 @@ foundry-id = 0.
 * platform_subtype = platform_subtype
 * target(variant_id) = (hw_platform&0xff,platform_version&0xff,(platform_version>>16)&0xff,platform_subtype&0xff|v8)
 * baseband
-* pmic_info(pmic_type,pmic_version,pmic_target)[] = (pmic_type,pmic_version|v7)
-** pmic_target
-
-*** Bits 0-7 = PMIC_MODEL
-*** Bits 8-15 = Minor version
-*** Bits 16-23 = Major version
-*** Bits 24-31 = Unused
+* pmic_info(pmic_type,pmic_version,pmic_target)[] = (pmic_type,pmic_version|v7),(all|>=v8)
 * platform_hlos_subtype
