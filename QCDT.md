@@ -48,6 +48,7 @@ foundry-id = 0.
 * baseband
 * pmic_info(pmic_type,pmic_version,pmic_target)[] = (pmic_type,pmic_version|v7)
 ** pmic_target
+
 *** Bits 0-7 = PMIC_MODEL
 *** Bits 8-15 = Minor version
 *** Bits 16-23 = Major version
