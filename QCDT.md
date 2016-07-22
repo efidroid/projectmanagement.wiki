@@ -24,7 +24,7 @@ exactly matches the foundry-id with the hardware, it chooses the device tree wit
 foundry-id = 0.
 * Bits 24-31 = Reserved
 
-### z = ID for SoC revision (hardware revision / SOC rev).
+### z = ID for SoC revision (hardware revision / SOC rev / soc_rev).
 
 ### y = ID for SBC (hardware variants / variant_id), etc.
 * Bits 0-7 = Platform hardware CDP/MTP
