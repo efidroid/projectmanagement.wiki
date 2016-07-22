@@ -61,3 +61,17 @@ if 0, Subtype of z will be used
 * baseband = custom assignment in target
 * pmic_info(pmic_type,pmic_version,pmic_target)[] = (pmic_type,pmic_version|v7),(pmic_type,pmic_version,from pmic_version and pmic_type|>=v8)
 * platform_hlos_subtype = (board_get_ddr_subtype() << 8) | (platform_get_boot_dev() << 16) | (platform_detect_panel() << 11)
+
+## Board C API
+* uint32_t board_platform_id(void); = board.platform
+* uint32_t board_target_id(void); = board.target
+* uint32_t board_baseband(void); = board.baseband
+* uint32_t board_hardware_id(void); = board.platform_hw
+* uint32_t board_soc_version(void); = board.platform_version
+* uint32_t board_hardware_subtype(void); = board.platform_subtype
+* uint32_t board_get_ddr_subtype(void); = SUBTYPE_512MB || 0
+* uint32_t board_hlos_subtype(void); = board.platform_hlos_subtype
+* uint32_t board_chip_serial(void); = board.chip_serial
+* uint32_t board_foundry_id(void); = board.foundry_id
+* uint8_t board_pmic_info(struct board_pmic_data *, uint8_t num_ent); = board.pmic_info[i]
+* uint32_t board_pmic_target(uint8_t num_ent); = board.pmic_info[num_ent].pmic_target
