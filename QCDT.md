@@ -53,11 +53,11 @@ if 0, Subtype of z will be used
 ## LK generic board struct
 * platform = msm_id
 * foundry_id = foundry_id (>=v9)
-* chip_serial
+* chip_serial = chip_serial (v10)
 * platform_version = msm_version
 * platform_hw = hw_platform
 * platform_subtype = platform_subtype
-* target(variant_id) = (hw_platform&0xff,platform_version&0xff,(platform_version>>16)&0xff,platform_subtype&0xff|v8)
-* baseband
-* pmic_info(pmic_type,pmic_version,pmic_target)[] = (pmic_type,pmic_version|v7),(.,.,from pmic_version and pmic_type|>=v8)
-* platform_hlos_subtype
+* target(variant_id) = (hw_platform&0xff,platform_version&0xff,(platform_version>>16)&0xff,platform_subtype&0xff) (>=v8)
+* baseband = custom assignment in target
+* pmic_info(pmic_type,pmic_version,pmic_target)[] = (pmic_type,pmic_version|v7),(pmic_type,pmic_version,from pmic_version and pmic_type|>=v8)
+* platform_hlos_subtype = (board_get_ddr_subtype() << 8) | (platform_get_boot_dev() << 16) | (platform_detect_panel() << 11)
