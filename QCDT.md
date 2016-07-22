@@ -79,7 +79,7 @@ if 0, Subtype of z will be used
 
 # Matching devicetree against board data
 
-## exact
+## STEP1: exact matches - only these will be considered for step 2
 * dt->platform_id->msm_id == board_platform_id()->msm_id
 * dt->variant_id->hw_platform == board_hardware_id()
 * dt->board_hw_subtype->subtype == board_hardware_subtype()
@@ -88,7 +88,7 @@ if 0, Subtype of z will be used
 * dt->variant_id->major,minor == board_target_id()->major,minor
 * dt->pmic_rev[i]->major,minor == board_pmic_target(i)->major,minor
 
-## best
+## STEP2: best match - the best matching entry will be used
 if a exact match for a type can't be found it matches against 0.
 * DTB_FOUNDRY: platform_id->platform_id == board_foundry_id()
 * DTB_PMIC_MODEL: pmic_rev->PMIC_MODEL == board_pmic_target(i)->PMIC_MODEL
