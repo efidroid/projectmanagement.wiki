@@ -89,13 +89,13 @@ if 0, Subtype of z will be used
 * dt->pmic_rev[i]->major,minor == board_pmic_target(i)->major,minor
 
 ## best
-* DTB_FOUNDRY
-* DTB_PMIC_MODEL
-* DTB_PANEL_TYPE
-* DTB_BOOT_DEVICE
-* DTB_SOC
-* DTB_MAJOR_MINOR
-* DTB_PMIC0
-* DTB_PMIC1
-* DTB_PMIC2
-* DTB_PMIC3
+if a exact match for a type can't be found it matches against 0.
+* DTB_FOUNDRY: platform_id->platform_id == board_foundry_id()
+* DTB_PMIC_MODEL: pmic_rev->PMIC_MODEL == board_pmic_target(i)->PMIC_MODEL
+* DTB_PANEL_TYPE: board_hw_subtype->panel == target_get_hlos_subtype()->panel
+* DTB_BOOT_DEVICE: board_hw_subtype->bootdev == target_get_hlos_subtype()->bootdev
+
+if a exact match for a type can't be found, the biggest one with <=exact-value is used
+* DTB_SOC: soc_rev == board_soc_version()
+* DTB_MAJOR_MINOR: variant_id->major,minor == board_target_id()->major,minor
+* DTB_PMIC*: pmic_rev[i]->major,minor == board_pmic_target(i)->major,minor
