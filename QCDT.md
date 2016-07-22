@@ -27,10 +27,29 @@ foundry-id = 0.
 ### z = ID for SoC revision (hardware revision / SOC rev / soc_rev).
 
 ### y = ID for SBC (hardware variants / variant_id), etc.
-* Bits 0-7 = Platform hardware CDP/MTP
+* Bits 0-7 = Platform hardware CDP/MTP (hw_platform)
 * Bits 8-15 = Platform minor version
 * Bits 16-23 = Platform major version
 * Bits 24-31 = Subtype (platform_subtype)
 
 ### y' = ID for platform subtype (platform_subtype) (assumed zero if absent)
 * if 0, Subtype of z will be used
+
+# Board Data (SMEM)
+
+## LK generic board struct
+* platform = msm_id
+* foundry_id
+* chip_serial
+* platform_version = msm_version
+* platform_hw = hw_platform
+* platform_subtype = platform_subtype
+* target(variant_id) = (hw_platform&0xff,platform_version&0xff,(platform_version>>16)&0xff,platform_subtype&0xff|v8)
+* baseband
+* pmic_info(pmic_type,pmic_version,pmic_target)[] = (pmic_type,pmic_version|v7)
+** pmic_target
+*** Bits 0-7 = PMIC_MODEL
+*** Bits 8-15 = Minor version
+*** Bits 16-23 = Major version
+*** Bits 24-31 = Unused
+* platform_hlos_subtype
