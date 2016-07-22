@@ -21,11 +21,14 @@ qcom,pmic-id = <pmic1 pmic2 pmic3 pmic4>;
 exactly matches the foundry-id with the hardware, it chooses the device tree with
 foundry-id = 0.
 * Bits 24-31 = Reserved
+
 ## z = ID for SoC revision (hardware revision / SOC rev).
+
 ## y = ID for SBC (hardware variants / variant_id), etc.
 * Bits 0-7 = Platform hardware CDP/MTP
 * Bits 8-15 = Platform minor version
 * Bits 16-23 = Platform major version
 * Bits 24-31 = Subtype (platform_subtype)
+
 ## y' = ID for platform subtype (platform_subtype) (assumed zero if absent)
 * if 0, Subtype of z will be used
