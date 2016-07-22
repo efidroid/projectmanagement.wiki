@@ -87,3 +87,15 @@ if 0, Subtype of z will be used
 * dt->soc_rev == board_soc_version()
 * dt->variant_id->major,minor == board_target_id()->major,minor
 * dt->pmic_rev[i]->major,minor == board_pmic_target(i)->major,minor
+
+## best
+* DTB_FOUNDRY
+* DTB_PMIC_MODEL
+* DTB_PANEL_TYPE
+* DTB_BOOT_DEVICE
+* DTB_SOC
+* DTB_MAJOR_MINOR
+* DTB_PMIC0
+* DTB_PMIC1
+* DTB_PMIC2
+* DTB_PMIC3
