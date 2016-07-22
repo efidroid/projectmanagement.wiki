@@ -84,9 +84,9 @@ if 0, Subtype of z will be used
 * dt->variant_id->hw_platform == board_hardware_id()
 * dt->board_hw_subtype->subtype == board_hardware_subtype()
 * dt->board_hw_subtype->DDR == target_get_hlos_subtype()->DDR
-* dt->soc_rev == board_soc_version()
-* dt->variant_id->major,minor == board_target_id()->major,minor
-* dt->pmic_rev[i]->major,minor == board_pmic_target(i)->major,minor
+* dt->soc_rev <= board_soc_version()
+* dt->variant_id->major,minor <= board_target_id()->major,minor
+* dt->pmic_rev[i]->major,minor <= board_pmic_target(i)->major,minor
 
 ## STEP2: best match - the best matching entry will be used
 if a exact match for a type can't be found it matches against 0.
