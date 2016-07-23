@@ -33,7 +33,7 @@ foundry-id = 0.
 * Bits 24-31 = Subtype (platform_subtype / board_hw_subtype)
 
 ### y' = ID for platform subtype (platform_subtype) (assumed zero if absent)
-if 0, Subtype of z will be used
+if 0, Subtype of y will be used
 * Bits 0-7 = subtype
 * Bits 8-10 = DDR detection
 * Bits 11-12 = Panel detection
