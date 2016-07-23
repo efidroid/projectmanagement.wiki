@@ -45,7 +45,7 @@ source build/envsetup.sh
    
     set up the toolchain for build system
 
-   support <b>gcc4,gcc5,gcc6 (default is gcc6)</b>
+   support <b>gcc5,gcc6 (default is gcc6)</b>
 ```
 lunch --toolchain
 ```
