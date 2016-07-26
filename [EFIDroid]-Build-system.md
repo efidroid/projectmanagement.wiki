@@ -41,16 +41,8 @@ first, setup your environment:
 source build/envsetup.sh
 ```
 
-### Opt choose
-   
-    set up the toolchain for build system
-
-   support <b>gcc5,gcc6 (default is gcc6)</b>
-```
-lunch --toolchain
-```
-
-then run lunch to select your device and buildtype
+then run lunch to select your device and buildtype.
+You can pass the parameter --toolchain if you want to use another toolchain from build/config.ini.
 ```
 lunch
 ```
