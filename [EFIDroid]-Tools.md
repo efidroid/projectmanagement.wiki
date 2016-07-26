@@ -28,3 +28,6 @@ this tool can split a fdt.img into separate *.dtb files
 
 # qcdtextract
 this tool can split a Qualcomm dt.img into separate *.dtb files
+
+# smemparse
+this tools parses a SMEM dump. SMEM is a table in RAM with several information about the device and can be dumped using "fastbootwrapper oem dump-mem <ADDR> <LEN>".
