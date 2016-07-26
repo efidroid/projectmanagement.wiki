@@ -19,6 +19,9 @@ lists all available commands
 ## oem dump-atags
 dumps the atags(legacy or fdt) that the stock bootloader generated for EFIDroid. **needs fastbootwrapper**
 
+## oem dump-mem
+dumps a memory range. **needs fastbootwrapper**
+
 ## oem memfill
 fills a memory range with the specified byte value. This can be useful for testing LCD drivers.
 
