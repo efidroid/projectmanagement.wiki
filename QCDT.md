@@ -3,6 +3,8 @@
 ```
 qcom,msm-id = <x y z>;
 ```
+LGE device trees have a fourth field for the LGE revision number.
+
 ## V2
 ```
 qcom,msm-id = <x z>;
