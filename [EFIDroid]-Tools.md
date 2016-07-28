@@ -31,3 +31,10 @@ this tool can split a Qualcomm dt.img into separate *.dtb files
 
 # smemparse
 this tools parses a SMEM dump. SMEM is a table in RAM with several information about the device and can be dumped using "fastbootwrapper oem dump-mem <ADDR> <LEN>".
+
+# mkefibootimg
+creates a boot.img that boots a .efi file. This does only work with EFIDroid's boot manager.
+Also, you don't need this if you just want to boot a single .efi file - fastboot automatically creates a boot.img from it before loading it to the device.
+
+the difference is that this tools lets you create a ramdisk and set the cmdline for the file to boot.
+You can create a ramdisk from a directory or use a prebuilt one(a fat partition image).
