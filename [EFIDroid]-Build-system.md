@@ -25,7 +25,7 @@ To clean/distclean all targets, run "clean" or "distclean"
 
 ## Makefiles
 ### Device configs
-See [Device-Config-documentation](https://github.com/efidroid/projectmanagement/wiki/Device-Config-documentation) for more information
+See [Device-Config-documentation](https://github.com/efidroid/projectmanagement/wiki/%5BReference%5D-Device-Config-documentation) for more information
 
 ### Modules
 When projects provide their own 'CMakeLists.txt' you don't have do worry about anything. If not we're not gonna fork these projects just to add our makefile because EFIDroid's build system is designed to build projects 'from outside' so we can easily update projects using repo manifests and have less maintenance work.
