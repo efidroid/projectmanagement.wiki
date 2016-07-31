@@ -11,16 +11,23 @@ See [Build system](https://github.com/efidroid/projectmanagement/wiki/%5BEFIDroi
 ## Generating the initial device tree
 You can automatically generate a basic device config from an existing Android or Recovery boot image of your device. If your device doesn't support boot.img's please get in contact with me because there are more things to fix then.
 ```
-./build/tools/create_device /path/to/boot.img
+create_device /path/to/boot.img
 ```
 This command asks for a few information you'll have to enter then.
+
+## configure build system for the new device
+```
+lunch
+```
+and select your newly created device
 
 ## Compile NOUEFI variant of LK
 Now you can build LK with the following command:
 ```
-DEVICEID=[vendor]/[codename] make -jX lk_nouefi_sideload
+make -jX lk_nouefi_sideload
 ```
 The "X" stands for the number of jobs. A good value to use is the number of cores of your processor. (including virtual ones if you have Hyperthreading enabled).
+If error messages get scrambled you should use the number 1.
 
 ## boot NOUEFI LK
 the previous command should produce a file called out/target/[vendor]/[codename]/lk_nouefi_sideload.img which you can either flash or 'fastboot boot' to your device.
@@ -31,7 +38,7 @@ if everything went well you'll have your device in a custom fastboot state.
 while your device is booted in NOUEFI mode and connected to your computer you can run the following command to do so:
 
 ```
-build/tools/finalize_device device/[VENDOR]/[CODENAME]
+finalize_device device/[VENDOR]/[CODENAME]
 ```
 
 ## Display driver
@@ -41,7 +48,7 @@ You may want to get in contact with others on [Slack](http://join-efidroid.rhclo
 ## compile UEFI
 Now you can build the whole project with the following command:
 ```
-DEVICEID=[vendor]/[codename] make -jX lk_sideload
+make -jX lk_sideload
 ```
 
 ## boot UEFI
