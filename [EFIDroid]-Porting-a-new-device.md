@@ -1,6 +1,13 @@
 ## Important note
 **At the moment, only devices with Qualcomm chipsets are supported. If you are a developer with another device AND you got a good way to debug(UART, JTAG, ...) please contact me so we can try to make it work.**
 
+# environment setup
+in case you haven't done so yet, run this command to setup your environment:
+```
+source build/envsetup.sh
+```
+See [Build system](https://github.com/efidroid/projectmanagement/wiki/%5BEFIDroid%5D-Build-system) for more information
+
 ## Generating the initial device tree
 You can automatically generate a basic device config from an existing Android or Recovery boot image of your device. If your device doesn't support boot.img's please get in contact with me because there are more things to fix then.
 ```
