@@ -57,4 +57,4 @@ this gets you back to the root directory of the build tree
 this lets you initiate a build from any directory
 
 #### lunch
-this sets up the DEVICEID and BUILDTYPE environment variables so you don't have to type them every time you want to build
+this configures the build system for a specific device
