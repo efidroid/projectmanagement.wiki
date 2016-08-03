@@ -10,7 +10,7 @@ Some supported, common variables are:
 * **DEVICE_NAME:** Display name of the device. (not the codename)
 * **LK_TARGET:** target LK project to build. This usually matches the SOC name. Check [the sourcecode](https://github.com/efidroid/lk/tree/LA.BF64/project) for a list of supported targets.
 * **EDK2_BASE:** loading address of UEFI. This should be MAXMEM - DRAM_SIZE
-* **DRAM_SIZE:** initial memory size of UEFI. this usually should be 0x02000000 (32MB)
+* **EDK2_SIZE:** initial memory size of UEFI. this usually should be 0x02000000 (32MB)
 * **BOOTIMG_BASE:** the initial loading address of LK, this should match the address used by Android
 * **LCD_DENSITY:** your device's lcd density. you can obtain this value from the 'ro.sf.lcd_density' variable of your device's build.prop.
 * **LK_BASE:** the address to compile LK for. In LK terms this is the MEMBASE.
