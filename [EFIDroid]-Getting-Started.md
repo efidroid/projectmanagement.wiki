@@ -2,7 +2,7 @@ To get started with EFIDroid, you'll need to get
 familiar with [Git and Repo](http://source.android.com/source/using-repo.html).
 
 # Installing dependencies
-## Ubuntu
+## Ubuntu/Debian
 ```
 apt-get install flex cmake bison zlib1g-dev autopoint autoconf libtool g++ uuid-dev
 ```
