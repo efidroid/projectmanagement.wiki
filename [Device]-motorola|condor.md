@@ -1,3 +1,7 @@
+# OEM bugs
+* fastboot boot ignores the boot.img's dt.img
+* fastboot boot randomly fails to boot Linux
+
 # partition table
 ```
 Found valid GPT with protective MBR; using GPT
