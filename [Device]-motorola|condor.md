@@ -1,6 +1,7 @@
-# OEM bugs
+# stock bootloader weirdness
 * fastboot boot ignores the boot.img's dt.img
 * fastboot boot randomly fails to boot Linux
+* aboot edits the cmdline using regex, i.e. the console parameter is set to null
 
 # partition table
 ```
