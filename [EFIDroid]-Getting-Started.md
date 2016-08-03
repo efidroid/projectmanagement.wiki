@@ -7,6 +7,7 @@ familiar with [Git and Repo](http://source.android.com/source/using-repo.html).
 apt-get install flex cmake bison zlib1g-dev autopoint autoconf libtool g++ uuid-dev
 ```
 
+
 # Downloading the Source
 To initialize your local repository using the EFIDroid trees, use a command like this:
 
@@ -15,6 +16,7 @@ To initialize your local repository using the EFIDroid trees, use a command like
 Then to sync up:
 
     repo sync
+
 
 # Building
 Please see [Build system](https://github.com/efidroid/projectmanagement/wiki/%5BEFIDroid%5D-Build-system) for building instructions.
