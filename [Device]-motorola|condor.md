@@ -3,7 +3,6 @@
 * fastboot boot randomly fails to boot Linux
 * aboot edits the cmdline using regex, i.e. the console parameter is set to null
 
-
 # RAM ptable
 ```
 ID	Address                              	  Size	Attr	Cat	Domain	Type	Parts
@@ -13,7 +12,6 @@ ID	Address                              	  Size	Attr	Cat	Domain	Type	Parts
 3:	0x00000000fe800000-0x00000000fe808000	  32kB	rw	imem	default	sys	0
 4:	0x000000000de00000-0x000000000df00000	   1MB	rw	sdram	default	boot1	0
 ```
-
 
 # partition table
 ```
