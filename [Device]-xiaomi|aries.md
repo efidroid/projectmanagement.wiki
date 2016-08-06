@@ -1,3 +1,6 @@
+# Notes
+- some devices have two modem,boot and system partition (dualsystem)
+
 # RAM ptable
 ```
 ID	Address                              	  Size	Attr	Cat	Domain	Type	Parts
