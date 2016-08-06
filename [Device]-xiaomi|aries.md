@@ -1,3 +1,14 @@
+# RAM ptable
+```
+ID	Address                              	  Size	Attr	Cat	Domain	Type	Parts
+0:	0x0000000080000000-0x00000000c0000000	   1GB	rw	sdram	default	sys	8
+1:	0x00000000c0000000-0x0000000100000000	   1GB	rw	sdram	default	sys	8
+2:	0x0000000000020000-0x0000000000040000	 128kB	rw	iram	default	sys	0
+3:	0x000000002a000000-0x000000002a060000	 384kB	rw	imem	default	sys	0
+4:	0x000000008ff00000-0x0000000090000000	   1MB	rw	sdram	default	boot1	0
+5:	0x0000000088f00000-0x0000000089000000	   1MB	rw	sdram	default	appsbl	0
+```
+
 # partition table
 ```
 Found valid GPT with protective MBR; using GPT
