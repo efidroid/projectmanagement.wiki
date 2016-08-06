@@ -1,5 +1,5 @@
 # Notes
-- some devices have two modem, boot and system partition (dualsystem)
+- some devices have two modem, boot and system partitions (dualsystem)
 
 # RAM ptable
 ```
