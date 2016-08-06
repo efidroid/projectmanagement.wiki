@@ -3,6 +3,18 @@
 * fastboot boot randomly fails to boot Linux
 * aboot edits the cmdline using regex, i.e. the console parameter is set to null
 
+
+# RAM ptable
+```
+ID	Address                              	  Size	Attr	Cat	Domain	Type	Parts
+0:	0x0000000000000000-0x0000000020000000	 512MB	rw	sdram	default	sys	8
+1:	0x0000000020000000-0x0000000040000000	 512MB	rw	sdram	default	sys	8
+2:	0x00000000fc100000-0x00000000fc120000	 128kB	rw	iram	default	sys	0
+3:	0x00000000fe800000-0x00000000fe808000	  32kB	rw	imem	default	sys	0
+4:	0x000000000de00000-0x000000000df00000	   1MB	rw	sdram	default	boot1	0
+```
+
+
 # partition table
 ```
 Found valid GPT with protective MBR; using GPT
