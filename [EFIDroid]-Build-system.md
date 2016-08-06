@@ -43,6 +43,7 @@ source build/envsetup.sh
 
 then run lunch to select your device and buildtype.
 You can pass the parameter --toolchain if you want to use another toolchain from build/config.ini.
+if don't have the device in your tree use the parameter --online to include all officially supported devices from github in the list. It will be downloaded automatically when building for the first time.
 ```
 lunch
 ```
