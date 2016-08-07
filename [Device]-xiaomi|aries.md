@@ -14,38 +14,37 @@ ID	Address                              	  Size	Attr	Cat	Domain	Type	Parts
 
 # partition table
 ```
-Found valid GPT with protective MBR; using GPT
+Model: MMC 032G94 (sd/mmc)
+Disk /dev/block/mmcblk0: 31268536320B
+Sector size (logical/physical): 512B/512B
+Partition Table: gpt
+Disk Flags: 
 
-Disk /dev/block/mmcblk0: 61071360 sectors, 1148M
-Logical sector size: 512
-Partition table holds up to 28 entries
-First usable sector is 34, last usable sector is 61071326
-
-Number  Start (sector)    End (sector)  Size       Code  Name
-   1              34          348191        169M   0700  modem
-   2          348192          348193        1024   0700  
-   3          348194          349217        512K   0700  sbl1
-   4          349218          350241        512K   0700  sbl2
-   5          350242          352289       1024K   0700  sbl3
-   6          352290          354337       1024K   0700  rpm
-   7          354338          356385       1024K   0700  tz
-   8          356386          357409        512K   0700  DDR
-   9          357410          365601       4096K   0700  aboot
-  10          365602          367649       1024K   0700  misc
-  11          367650          373489       2920K   0700  logo
-  12          373490          375049        780K   0700  m9kefs1
-  13          375050          376609        780K   0700  m9kefs2
-  14          376610          376611        1024   0700  m9kefsc
-  15          376612          393215       8302K   0700  bk1
-  16          393216          394775        780K   0700  m9kefs3
-  17          394776          524287       63.2M   0700  bk2
-  18          524288          585725       29.9M   0700  boot
-  19          585726          585727        1024   0700  
-  20          585728          616447       15.0M   0700  recovery
-  21          616448          638975       11.0M   0700  bk3
-  22          638976          655359       8192K   0700  persist
-  23          655360         2752509       1023M   0700  system
-  24         2752510         2752511        1024   0700  
-  25         2752512         3538943        384M   0700  cache
-  26         3538944        61071326       27.4G   0700  userdata
+Number  Start        End           Size          File system  Name      Flags
+ 1      17408B       178274303B    178256896B    fat16        modem     msftdata
+ 2      178274304B   178275327B    1024B         fat16                  msftdata
+ 3      178275328B   178799615B    524288B                    sbl1
+ 4      178799616B   179323903B    524288B                    sbl2
+ 5      179323904B   180372479B    1048576B                   sbl3
+ 6      180372480B   181421055B    1048576B                   rpm
+ 7      181421056B   182469631B    1048576B                   tz
+ 8      182469632B   182993919B    524288B                    DDR
+ 9      182993920B   187188223B    4194304B                   aboot
+10      187188224B   188236799B    1048576B                   misc
+11      188236800B   191226879B    2990080B                   logo
+12      191226880B   192025599B    798720B                    m9kefs1
+13      192025600B   192824319B    798720B                    m9kefs2
+14      192824320B   192825343B    1024B                      m9kefsc
+15      192825344B   201326591B    8501248B                   bk1
+16      201326592B   202125311B    798720B                    m9kefs3
+17      202125312B   268435455B    66310144B                  bk2
+18      268435456B   299891711B    31456256B                  boot
+19      299891712B   299892735B    1024B
+20      299892736B   315621375B    15728640B                  recovery
+21      315621376B   327155711B    11534336B                  bk3
+22      327155712B   335544319B    8388608B      ext4         persist
+23      335544320B   1409285119B   1073740800B   ext4         system
+24      1409285120B  1409286143B   1024B
+25      1409286144B  1811939327B   402653184B    ext4         cache
+26      1811939328B  31268519423B  29456580096B               userdata
 ```
