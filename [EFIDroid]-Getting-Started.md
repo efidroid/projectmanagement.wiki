@@ -7,6 +7,11 @@ familiar with [Git and Repo](http://source.android.com/source/using-repo.html).
 apt-get install flex cmake bison zlib1g-dev autopoint autoconf libtool uuid-dev git-core build-essential zip curl gcc-multilib g++-multilib
 ```
 
+## Arch Linux
+```
+pacman -S base-devel cmake zlib git zip curl
+```
+
 
 # Downloading the Source
 To initialize your local repository using the EFIDroid trees, use a command like this:
