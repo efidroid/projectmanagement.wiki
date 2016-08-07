@@ -10,7 +10,7 @@
 #define BOOT1_MODE      0x6f656d11
 ```
 
-# special atag's
+# additional atag's
 - pureason(0xf1000401): target_check_power_on_reason() | (RESTART_EVENT_*)
 - memvendor(0xf1000402): smem_read_alloc_entry(SMEM_ID_VENDOR_DDR2, &ddrinfo, sizeof(unsigned));
 - hwversion(0xf1000403): board_platform_version()
