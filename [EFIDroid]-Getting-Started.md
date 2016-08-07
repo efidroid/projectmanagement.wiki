@@ -4,7 +4,7 @@ familiar with [Git and Repo](http://source.android.com/source/using-repo.html).
 # Installing dependencies
 ## Ubuntu/Debian
 ```
-apt-get install flex cmake bison zlib1g-dev autopoint autoconf libtool g++ uuid-dev
+apt-get install flex cmake bison zlib1g-dev autopoint autoconf libtool uuid-dev git-core build-essential zip curl gcc-multilib g++-multilib
 ```
 
 
