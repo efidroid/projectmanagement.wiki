@@ -4,8 +4,8 @@
 # additional reboot modes
 ```
 #define KPANIC_MODE     0x77665508
-#define WDOG_MODE	0x77665509
-#define OTHER_MODE	0x77665510
+#define WDOG_MODE       0x77665509
+#define OTHER_MODE      0x77665510
 #define BOOT0_MODE      0x6f656d10
 #define BOOT1_MODE      0x6f656d11
 ```
