@@ -9,7 +9,7 @@ apt-get install flex cmake bison zlib1g-dev autopoint autoconf libtool uuid-dev 
 
 ## Arch Linux
 ```
-pacman -S base-devel cmake zlib git zip curl
+pacman -S iasl ruby base-devel xz cmake cpio git python2 gcc-multilib zlib zip curl
 ```
 
 
