@@ -17,13 +17,13 @@
 
 [https://github.com/MiCode/mi2_lk/blob/master/target/msm8960/init.c#L311](restart_reason parsing)
 ```
-#define RESTART_EVENT_WDOG	0x10000
-#define RESTART_EVENT_MPM	0x20000
-#define RESTART_EVENT_SRST	0x30000
-#define RESTART_EVENT_SECRST	0x40000
-#define RESTART_EVENT_KPANIC	0x80000
-#define RESTART_EVENT_NORMAL	0x100000
-#define RESTART_EVENT_OTHER	0x200000
+#define RESTART_EVENT_WDOG      0x10000
+#define RESTART_EVENT_MPM       0x20000
+#define RESTART_EVENT_SRST      0x30000
+#define RESTART_EVENT_SECRST    0x40000
+#define RESTART_EVENT_KPANIC    0x80000
+#define RESTART_EVENT_NORMAL    0x100000
+#define RESTART_EVENT_OTHER     0x200000
 ```
 
 # RAM ptable
