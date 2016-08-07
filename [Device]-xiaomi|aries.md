@@ -15,7 +15,7 @@
 - memvendor(0xf1000402): smem_read_alloc_entry(SMEM_ID_VENDOR_DDR2, &ddrinfo, sizeof(unsigned));
 - hwversion(0xf1000403): board_platform_version()
 
-[https://github.com/MiCode/mi2_lk/blob/master/target/msm8960/init.c#L311](restart_reason parsing)
+[restart_reason parsing](https://github.com/MiCode/mi2_lk/blob/master/target/msm8960/init.c#L311)
 ```
 #define RESTART_EVENT_WDOG      0x10000
 #define RESTART_EVENT_MPM       0x20000
