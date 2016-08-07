@@ -44,50 +44,49 @@ ID	Address                              	  Size	Attr	Cat	Domain	Type	Parts
 
 # partition table
 ```
-Found valid GPT with protective MBR; using GPT
+Model: MMC 004G90 (sd/mmc)
+Disk /dev/block/mmcblk0: 3959422976B
+Sector size (logical/physical): 512B/512B
+Partition Table: gpt
+Disk Flags: 
 
-Disk /dev/block/mmcblk0: 7733248 sectors, 3776M
-Logical sector size: 512
-Partition table holds up to 36 entries
-First usable sector is 34, last usable sector is 7733214
-
-Number  Start (sector)    End (sector)  Size       Code  Name
-   1             256          131327       64.0M   0700  modem
-   2          131328          132351        512K   0700  sbl1
-   3          132352          132415       32768   0700  DDR
-   4          132608          133631        512K   0700  aboot
-   5          135608          136007        200K   0700  rpm
-   6          136608          137407        400K   0700  tz
-   7          137608          137671       32768   0700  sdi
-   8          137672          138695        512K   0700  utags
-   9          138696          142791       2048K   0700  logs
-  10          142792          147455       2332K   0700  padA
-  11          147456          148479        512K   0700  abootBackup
-  12          150456          150855        200K   0700  rpmBackup
-  13          151456          152255        400K   0700  tzBackup
-  14          152456          152519       32768   0700  sdiBackup
-  15          152520          153543        512K   0700  utagsBackup
-  16          153544          155647       1052K   0700  padB
-  17          155648          158719       1536K   0700  modemst1
-  18          158720          161791       1536K   0700  modemst2
-  19          161792          162767        488K   0700  hob
-  20          162768          162831       32768   0700  dhob
-  21          163072          166143       1536K   0700  fsg
-  22          166144          166145        1024   0700  fsc
-  23          166146          166161        8192   0700  ssd
-  24          166162          168209       1024K   0700  sp
-  25          168210          168465        128K   0700  cid
-  26          168466          174609       3072K   0700  pds
-  27          174610          182801       4096K   0700  logo
-  28          182802          190993       4096K   0700  clogo
-  29          191232          207615       8192K   0700  persist
-  30          207616          208639        512K   0700  misc
-  31          208640          229039        9.9M   0700  boot
-  32          229040          249599       10.0M   0700  recovery
-  33          249600         1179647        454M   0700  cache
-  34         1179648         3014655        896M   0700  system
-  35         3014656         3031039       8192K   0700  kpan
-  36         3031040         7731967       2295M   0700  userdata
+Number  Start        End          Size         File system  Name         Flags
+ 1      131072B      67239935B    67108864B    ext4         modem        msftdata
+ 2      67239936B    67764223B    524288B                   sbl1
+ 3      67764224B    67796991B    32768B                    DDR
+ 4      67895296B    68419583B    524288B                   aboot        legacy_boot
+ 5      69431296B    69636095B    204800B                   rpm          legacy_boot
+ 6      69943296B    70352895B    409600B                   tz           legacy_boot
+ 7      70455296B    70488063B    32768B                    sdi
+ 8      70488064B    71012351B    524288B                   utags
+ 9      71012352B    73109503B    2097152B                  logs
+10      73109504B    75497471B    2387968B                  padA         msftdata
+11      75497472B    76021759B    524288B                   abootBackup
+12      77033472B    77238271B    204800B                   rpmBackup
+13      77545472B    77955071B    409600B                   tzBackup
+14      78057472B    78090239B    32768B                    sdiBackup    msftdata
+15      78090240B    78614527B    524288B                   utagsBackup
+16      78614528B    79691775B    1077248B                  padB         msftdata
+17      79691776B    81264639B    1572864B                  modemst1
+18      81264640B    82837503B    1572864B                  modemst2
+19      82837504B    83337215B    499712B                   hob
+20      83337216B    83369983B    32768B                    dhob
+21      83492864B    85065727B    1572864B     ext2         fsg
+22      85065728B    85066751B    1024B                     fsc
+23      85066752B    85074943B    8192B                     ssd
+24      85074944B    86123519B    1048576B                  sp
+25      86123520B    86254591B    131072B                   cid
+26      86254592B    89400319B    3145728B     ext3         pds
+27      89400320B    93594623B    4194304B                  logo
+28      93594624B    97788927B    4194304B                  clogo
+29      97910784B    106299391B   8388608B     ext4         persist      msftdata
+30      106299392B   106823679B   524288B                   misc
+31      106823680B   117268479B   10444800B                 boot
+32      117268480B   127795199B   10526720B                 recovery
+33      127795200B   603979775B   476184576B   ext4         cache        msftdata
+34      603979776B   1543503871B  939524096B   ext4         system       msftdata
+35      1543503872B  1551892479B  8388608B                  kpan
+36      1551892480B  3958767615B  2406875136B               userdata     msftdata
 ```
 
 # full boot log
