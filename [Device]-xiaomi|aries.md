@@ -1,6 +1,31 @@
 # Notes
 - some devices have two modem, boot and system partitions (dualsystem)
 
+# additional reboot modes
+```
+#define KPANIC_MODE     0x77665508
+#define WDOG_MODE	0x77665509
+#define OTHER_MODE	0x77665510
+#define BOOT0_MODE      0x6f656d10
+#define BOOT1_MODE      0x6f656d11
+```
+
+# special atag's
+- pureason(0xf1000401): target_check_power_on_reason() | (RESTART_EVENT_*)
+- memvendor(0xf1000402): smem_read_alloc_entry(SMEM_ID_VENDOR_DDR2, &ddrinfo, sizeof(unsigned));
+- hwversion(0xf1000403): board_platform_version()
+
+[https://github.com/MiCode/mi2_lk/blob/master/target/msm8960/init.c#L311](restart_reason parsing)
+```
+#define RESTART_EVENT_WDOG	0x10000
+#define RESTART_EVENT_MPM	0x20000
+#define RESTART_EVENT_SRST	0x30000
+#define RESTART_EVENT_SECRST	0x40000
+#define RESTART_EVENT_KPANIC	0x80000
+#define RESTART_EVENT_NORMAL	0x100000
+#define RESTART_EVENT_OTHER	0x200000
+```
+
 # RAM ptable
 ```
 ID	Address                              	  Size	Attr	Cat	Domain	Type	Parts
