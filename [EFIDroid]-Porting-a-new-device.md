@@ -24,13 +24,13 @@ and select your newly created device
 ## Compile NOUEFI variant of LK
 Now you can build LK with the following command:
 ```
-make -jX lk_nouefi_sideload
+make -jX lk
 ```
 The "X" stands for the number of jobs. A good value to use is the number of cores of your processor. (including virtual ones if you have Hyperthreading enabled).
 If error messages get scrambled you should use the number 1.
 
 ## boot NOUEFI LK
-the previous command should produce a file called out/target/[vendor]/[codename]/lk_nouefi_sideload.img which you can either flash or 'fastboot boot' to your device.
+the previous command should produce a file called out/target/[vendor]/[codename]/lk.img which you can either flash or 'fastboot boot' to your device.
 
 if everything went well you'll have your device in a custom fastboot state.
 
@@ -48,11 +48,11 @@ You may want to get in contact with others on [Slack](http://join-efidroid.rhclo
 ## compile UEFI
 Now you can build the whole project with the following command:
 ```
-make -jX lk_sideload
+make -jX uefi
 ```
 
 ## boot UEFI
-the previous command should produce a file called out/target/[vendor]/[codename]/lk_sideload.img which you can either flash or 'fastboot boot' to your device.
+the previous command should produce a file called out/target/[vendor]/[codename]/uefi_boot.img which you can either flash or 'fastboot boot' to your device.
 
 if everything went well you'll see the UEFI UI and you're done porting.
 
