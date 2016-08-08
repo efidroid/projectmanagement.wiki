@@ -12,8 +12,8 @@
 
 ## Make targets
 ### most important targets
-* **lk_sideload:** make a bootable Android image from LK which can be flashed to boot/recovery or can be sideloaded from fastboot
-* **lk_nouefi_sideload:** same as 'lk_sideload' but without UEFI payload
+* **uefi:** make a bootable Android image with UEFI which can be flashed sideloaded from fastboot
+* **lk:** make a bootable Android image with LK which can be flashed sideloaded from fastboot
 
 ** Type make help to get a full list of targets **
 
