@@ -1,5 +1,5 @@
 # diffatags
-after booting lk_nouefi_sideload.img you can use this command to check which patches the stock bootloader applied to your device tree.
+after booting lk.img you can use this command to check which patches the stock bootloader applied to your device tree.
 
 # dtb_decompall
 decompiles all *.dtb files to *.dts in a directory
