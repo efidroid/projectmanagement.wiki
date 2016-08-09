@@ -16,7 +16,11 @@ msm8974: LA.BF.1.1.1-04310-8x74.0
 
 
 ## Notes
-`I didn't pick the commit '0ce96e9 target: msm8226: update dsi pll lock sequence' because it has too many conflicts`
+I didn't pick the following commits because it has too many conflicts:
+```
+0ce96e9 target: msm8226: update dsi pll lock sequence
+abe9ad4 target: msm8226: update dsi pll enable sequence
+```
 
 # qcom/LA.BR
 
