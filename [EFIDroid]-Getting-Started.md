@@ -25,3 +25,13 @@ Then to sync up:
 
 # Building
 Please see [Build system](https://github.com/efidroid/projectmanagement/wiki/%5BEFIDroid%5D-Build-system) for building instructions.
+
+
+# Ubuntu: libfl.so.2 error
+```
+error while loading shared libraries: /usr/lib/x86_64-linux-gnu/libfl.so.2: invalid ELF header
+```
+
+if you see this error in Ubuntu you need to do the following:
+- download this file: [libfl.so.2](https://github.com/efidroid/files/releases/download/misc/libfl.so.2)
+- copy it to /usr/lib/x86_64-linux-gnu/libfl.so.2 and overwrite the existing file(you need root for that)
