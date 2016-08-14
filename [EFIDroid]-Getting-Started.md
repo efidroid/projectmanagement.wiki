@@ -4,7 +4,9 @@ familiar with [Git and Repo](http://source.android.com/source/using-repo.html).
 # Installing dependencies
 ## Ubuntu/Debian
 ```
-apt-get install flex cmake bison zlib1g-dev autopoint autoconf libtool uuid-dev git-core build-essential zip curl gcc-multilib g++-multilib
+apt-get install flex cmake bison zlib1g-dev autopoint autoconf libtool uuid-dev git-core build-essential zip curl
+
+apt-get install acpica-tools autoconf autopoint bash bison build-essential bzip2 cmake diffutils file findutils flex git grep hostname perl python2.7 sed tar xz-utils uuid-dev zlib1g-dev zip curl
 ```
 
 ## Arch Linux
