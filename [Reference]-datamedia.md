@@ -22,4 +22,4 @@ if the process gets aborted you'll have the old,unused OBB data in /media/0/Andr
 
 ## 2 -> 3
 * create /misc/user/<user_id> for all existing users
-** create /misc/user/<user_id>/cacerts-added fo
+   * create /misc/user/<user_id>/cacerts-added fo
