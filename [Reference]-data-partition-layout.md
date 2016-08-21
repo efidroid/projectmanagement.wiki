@@ -3,8 +3,8 @@
 There are different layout versions. The version used is stored in /.layout_version
 * **0:** user data is stored in /media directly, all users have access to it
 * **1:** every user has it's own data in /media/\<user_id\>. OBB data is stored in /media/0/Android/obb
-* **2:** like 1 but with OBB data being stored in /media/obb
-* **3:** like 2 but with cacerts being stored in /misc/user/\<user_id\>
+* **2/API17:** like 1 but with OBB data being stored in /media/obb
+* **3/API20:** like 2 but with cacerts being stored in /misc/user/\<user_id\>
 
 # migration
 ## 0 -> 1
