@@ -23,7 +23,7 @@ if the process gets aborted you'll have the old,unused OBB data in /media/0/Andr
 ## 2 -> 3
 * for all existing users:
    * create /misc/user/<user_id>
-   * copy /keychain/cacerts-added to /misc/user/<user_id>/cacerts-added
+   * copy /keychain/cacerts-added to /misc/user/\<user_id\>/cacerts-added
    * copy /keychain/cacerts-removed /misc/user/<user_id>/cacerts-removed
 * delete /keychain/cacerts-added
 * delete /keychain/cacerts-removed
