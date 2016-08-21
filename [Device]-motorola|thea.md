@@ -42,3 +42,56 @@ ID	Address                              	  Size	Attr	Cat	Domain	Type	Parts
 3:	0x00000000fe800000-0x00000000fe806000	  32kB	rw	imem	default	sys	0
 4:	0x000000000fe00000-0x000000000ff00000	   1MB	rw	sdram	default	boot1	0
 ```
+
+# partition table
+```
+Model: MMC M8G1GC (sd/mmc)
+Disk /dev/block/mmcblk0: 7818182656B
+Sector size (logical/physical): 512B/512B
+Partition Table: gpt
+Disk Flags: 
+
+Number  Start        End          Size         File system  Name         Flags
+ 1      131072B      67239935B    67108864B    ext4         modem        msftdata
+ 2      67239936B    67764223B    524288B                   sbl1
+ 3      67764224B    67796991B    32768B                    DDR
+ 4      67895296B    68931583B    1036288B                  aboot        legacy_boot
+ 5      69431296B    69636095B    204800B                   rpm          legacy_boot
+ 6      69943296B    70352895B    409600B                   tz           legacy_boot
+ 7      70455296B    70488063B    32768B                    sdi
+ 8      70488064B    71012351B    524288B                   utags
+ 9      71012352B    73109503B    2097152B                  logs
+10      73109504B    75497471B    2387968B                  padA         msftdata
+11      75497472B    76533759B    1036288B                  abootBackup
+12      77033472B    77238271B    204800B                   rpmBackup
+13      77545472B    77955071B    409600B                   tzBackup
+14      78057472B    78090239B    32768B                    sdiBackup    msftdata
+15      78090240B    78614527B    524288B                   utagsBackup
+16      78643200B    79167487B    524288B                   frp
+17      79167488B    79720447B    552960B                   padB         msftdata
+18      79720448B    81293311B    1572864B                  modemst1
+19      81293312B    82866175B    1572864B                  modemst2
+20      82866176B    83365887B    499712B                   hob
+21      83365888B    83398655B    32768B                    dhob
+22      83492864B    85065727B    1572864B     ext2         fsg
+23      85065728B    85066751B    1024B                     fsc
+24      85066752B    85074943B    8192B                     ssd
+25      85074944B    86123519B    1048576B                  sp
+26      86123520B    86254591B    131072B                   cid
+27      86254592B    89400319B    3145728B     ext3         pds
+28      89400320B    93594623B    4194304B                  logo
+29      93594624B    97788927B    4194304B                  clogo
+30      97910784B    106299391B   8388608B     ext4         persist      msftdata
+31      106299392B   106823679B   524288B                   misc
+32      106823680B   117268479B   10444800B                 boot
+33      117268480B   127795199B   10526720B                 recovery
+34      127795200B   128843775B   1048576B                  deviceinfo   msftdata
+35      128843776B   145620991B   16777216B    ext4         ftmlog       msftdata
+36      145620992B   154009599B   8388608B                  kpan
+37      154009600B   167772159B   13762560B                 padC         msftdata
+38      167772160B   184549375B   16777216B                 keystore
+39      184549376B   218103807B   33554432B                 oem          msftdata
+40      218103808B   2315255807B  2097152000B  ext4         system       msftdata
+41      2315255808B  2577399807B  262144000B   ext4         cache        msftdata
+42      2577399808B  7818165759B  5240765952B  ext4         userdata     msftdata
+```
