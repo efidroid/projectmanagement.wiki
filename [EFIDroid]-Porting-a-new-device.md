@@ -63,9 +63,9 @@ go through the [stability checklist](https://github.com/efidroid/projectmanageme
 
 ## local OTA server for using EFIDroid Manager with a new device
 - Enable the [optional manifest](https://github.com/efidroid/manifest#enabling-optional-manifest) and re-sync
-- add your device to ota/devices.json
-- run make otapackage
-- add a new device directory: ota/[VENDOR]/[DEVICE]
+- add your device to `ota/devices.json`
+- run `make otapackage`
+- add a new device directory: `ota/[VENDOR]/[DEVICE]`
 - create ota/[VENDOR]/[DEVICE]/info.json and add a new release. example:
 ```
 [
@@ -75,5 +75,5 @@ go through the [stability checklist](https://github.com/efidroid/projectmanageme
   }
 ]
 ```
-- run start_local_otaserver IP
-- open a root shell on your Android device and run setprop efidroid.server_url "http://IP:PORT"
+- run `start_local_otaserver IP`
+- open a root shell on your Android device and run `setprop efidroid.server_url "http://IP:PORT"`
