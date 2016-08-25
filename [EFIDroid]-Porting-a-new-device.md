@@ -59,3 +59,19 @@ if everything went well you'll see the UEFI UI and you're done porting.
 
 ## Stability test
 go through the [stability checklist](https://github.com/efidroid/projectmanagement/wiki/%5BEFIDroid%5D-Device-port-stability-checklist)
+
+
+## local OTA server for using EFIDroid Manager with a new device
+- Enable the [optional manifest](https://github.com/efidroid/manifest#enabling-optional-manifest) and re-sync
+- add your device to ota/devices.json
+- run make otapackage
+- add a new device directory ota/[VENDOR]/[DEVICE]
+- create ota/[VENDOR]/[DEVICE]/info.json and add a new release. example:
+```
+[
+  {
+    "file": "https://IP:PORT/builds/motorola/condor/otapackage-20160825-motorola_condor.zip",
+    "timestamp": 1472114334
+  }
+]
+```
