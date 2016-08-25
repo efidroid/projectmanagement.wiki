@@ -1,7 +1,7 @@
 #### Xiaomi MI2 ([xiaomi/aries](https://github.com/efidroid/device/tree/xiaomi/aries)):
 [Michael Zimmermann](https://github.com/M1cha)
 
-#### Xiaomi Mi3w ([xiaomi/cranco](https://github.com/efidroid/device/tree/xiaomi/cranco)):
+#### Xiaomi Mi3w ([xiaomi/cancro](https://github.com/efidroid/device/tree/xiaomi/cancro)):
 [Joey Rizzoli](https://github.com/jrizzoli)
 
 #### Moto E ([motorola/condor](https://github.com/efidroid/device/tree/motorola/condor)):
