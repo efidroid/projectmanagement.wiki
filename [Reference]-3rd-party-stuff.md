@@ -1,21 +1,18 @@
-# Code
-[Qualcomm fork of LK (Little Kernel)](https://codeaurora.org/cgit/quic/la/kernel/lk)
-
-[Tianocode EDK II](https://github.com/tianocore/edk2)
+# for compilation
+[a few lines of AOSP's makefiles](https://android.googlesource.com/platform/build)
 
 [lns](http://tartarus.org/~simon-git/gitweb/?p=lns.git)
 
 [roomservice](https://github.com/CyanogenMod/android_build/blob/cm-13.0/tools/roomservice.py)
 
-[a few lines of AOSP's makefiles](https://android.googlesource.com/platform/build)
+[dtbtool](https://github.com/CyanogenMod/android_device_qcom_common/tree/cm-13.0/dtbtool)
 
-[parts of AOSP's bionic](https://android.googlesource.com/platform/bionic)
+[DTC](https://git.kernel.org/cgit/utils/dtc/dtc.git)
 
-[parts of AOSP's system/core](https://android.googlesource.com/platform/system/core)
+# for bootloaders
+[Qualcomm fork of LK (Little Kernel)](https://codeaurora.org/cgit/quic/la/kernel/lk)
 
-[parts of AOSP's recovery](https://android.googlesource.com/platform/bootable/recovery)
-
-[sepolicy-inject](https://bitbucket.org/joshua_brindle/sepolicy-inject)
+[Tianocode EDK II](https://github.com/tianocore/edk2)
 
 [libaroma](https://github.com/aromadev/libaroma)
 
@@ -23,31 +20,40 @@
 
 [dosfstools](https://github.com/dosfstools/dosfstools)
 
+[GrubFs](https://github.com/Clover-EFI-Bootloader/clover/commits/master/GrubFS)
+
+# for multiboot
+[sepolicy-inject](https://bitbucket.org/joshua_brindle/sepolicy-inject)
+
+[selinux](https://github.com/SELinuxProject/selinux)
+
+[libfuse](https://github.com/libfuse/libfuse)
+
+[util-linux](https://git.kernel.org/cgit/utils/util-linux/util-linux.git)
+
+[e2fsprogs](http://git.kernel.org/cgit/fs/ext2/e2fsprogs.git)
+
+[busybox](https://git.busybox.net/busybox)
+
+[parts of AOSP's bionic](https://android.googlesource.com/platform/bionic)
+
+[parts of AOSP's system/core](https://android.googlesource.com/platform/system/core)
+
+[parts of AOSP's recovery](https://android.googlesource.com/platform/bootable/recovery)
+
+# commonly used projects
+[inih](https://github.com/benhoyt/inih)
+
+[squirrel](https://github.com/albertodemichelis/squirrel)
+
+# libaroma dependencies
 [libpng](https://android.googlesource.com/platform/external/libpng)
 
 [freetype2](http://git.savannah.gnu.org/cgit/freetype/freetype2.git)
 
 [jpeg](https://android.googlesource.com/platform/external/jpeg)
 
-[squirrel](https://github.com/albertodemichelis/squirrel)
-
 [zlib](https://android.googlesource.com/platform/external/zlib)
-
-[GrubFs](https://github.com/Clover-EFI-Bootloader/clover/commits/master/GrubFS)
-
-[dtbtool](https://github.com/CyanogenMod/android_device_qcom_common/tree/cm-13.0/dtbtool)
-
-[util-linux](https://git.kernel.org/cgit/utils/util-linux/util-linux.git)
-
-[busybox](https://git.busybox.net/busybox)
-
-[selinux](https://github.com/SELinuxProject/selinux)
-
-[inih](https://github.com/benhoyt/inih)
-
-[e2fsprogs](http://git.kernel.org/cgit/fs/ext2/e2fsprogs.git)
-
-[libfuse](https://github.com/libfuse/libfuse)
 
 # fonts
 [Roboto](https://github.com/google/fonts/tree/master/apache/roboto)
