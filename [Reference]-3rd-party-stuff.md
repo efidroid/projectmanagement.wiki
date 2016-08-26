@@ -15,9 +15,7 @@
 
 [parts of AOSP's recovery](https://android.googlesource.com/platform/bootable/recovery)
 
-[DynFileFS](http://ftp.slax.org/Slax-7.x-development/sources/Slax-7.0-sources/DynFileFS)
-
-[sepolicy-inject](https://github.com/xmikos/setools-android/tree/master/jni/sepolicy-inject)
+[sepolicy-inject](https://bitbucket.org/joshua_brindle/sepolicy-inject)
 
 [libaroma](https://github.com/aromadev/libaroma)
 
@@ -39,8 +37,6 @@
 
 [dtbtool](https://github.com/CyanogenMod/android_device_qcom_common/tree/cm-13.0/dtbtool)
 
-[tracy](https://github.com/MerlijnWajer/tracy)
-
 [util-linux](https://git.kernel.org/cgit/utils/util-linux/util-linux.git)
 
 [busybox](https://git.busybox.net/busybox)
@@ -50,8 +46,6 @@
 [inih](https://github.com/benhoyt/inih)
 
 [e2fsprogs](http://git.kernel.org/cgit/fs/ext2/e2fsprogs.git)
-
-[f2fs-tools](http://git.kernel.org/cgit/linux/kernel/git/jaegeuk/f2fs-tools.git)
 
 [libfuse](https://github.com/libfuse/libfuse)
 
