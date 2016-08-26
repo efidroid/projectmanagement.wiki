@@ -9,6 +9,8 @@
 
 [DTC](https://git.kernel.org/cgit/utils/dtc/dtc.git)
 
+[Python Tabulate](https://pypi.python.org/pypi/tabulate)
+
 # for bootloaders
 [Qualcomm fork of LK (Little Kernel)](https://codeaurora.org/cgit/quic/la/kernel/lk)
 
