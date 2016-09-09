@@ -75,5 +75,5 @@ go through the [stability checklist](https://github.com/efidroid/projectmanageme
   }
 ]
 ```
-- run `start_local_otaserver IP`
+- run `start_local_otaserver PORT`
 - open a root shell on your Android device and run `setprop efidroid.server_url "http://IP:PORT"`
