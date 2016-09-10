@@ -44,7 +44,7 @@ finalize_device device/[VENDOR]/[CODENAME]
 ## Display driver
 There are two different drivers and they can be selected from your device's lk_inc.mk.
 The default one is `DISPLAY_2NDSTAGE` which relies on the stock bootloader having initialized the screen already.
-If that you doesn't work you can try DISPLAY_2NDSTAGE_DTB which uses information from your device's dt.img to initialize the screen. Of course, this only works if you device does use a device tree instead of classical atags.
+If that you doesn't work you can try `DISPLAY_2NDSTAGE_DTB` which uses information from your device's dt.img to initialize the screen. Of course, this only works if you device does use a device tree instead of classical atags.
 
 If that still doesn't work for you, you can get in contact with others on [Slack](http://join-efidroid.rhcloud.com/) to discuss the problem.
 
