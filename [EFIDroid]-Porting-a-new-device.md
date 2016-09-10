@@ -42,8 +42,11 @@ finalize_device device/[VENDOR]/[CODENAME]
 ```
 
 ## Display driver
-this probably is the most complicated part. If the 2NDSTAGE driver doesn't work for you, you have to write a panel driver.
-You may want to get in contact with others on [Slack](http://join-efidroid.rhcloud.com/) to discuss this.
+There are two different drivers and they can be selected from your device's lk_inc.mk.
+The default one is DISPLAY_2NDSTAGE which relies on the stock bootloader having initialized the screen already.
+If that you doesn't work you can try DISPLAY_2NDSTAGE_DTB which uses information from your device's dt.img to initialize the screen. Of course, this only works if you device does use a device tree instead of classical atags.
+
+If that still doesn't work for you, you can get in contact with others on [Slack](http://join-efidroid.rhcloud.com/) to discuss the problem.
 
 ## compile UEFI
 Now you can build the whole project with the following command:
