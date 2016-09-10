@@ -6,4 +6,4 @@
 - [ ] does UEFI recognize the SDcard?
 - [ ] does UEFI recognize the SDcard when booting from a power-off state?
 - [ ] verify that booting both internal and multiboot ROM's via UEFI doesn't give more selinux denials than with the stock bootloader
-- [ ] verify that recovery does work correctly (can all partitions be mounted)
+- [ ] verify that recovery does work correctly (can all partitions be mounted?)
