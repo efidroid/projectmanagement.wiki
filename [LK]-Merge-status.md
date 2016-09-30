@@ -16,7 +16,7 @@ msm8974: LA.BF.1.1.3_rb1.13
 
 
 ## Notes
-I didn't pick the following commits because it has too many conflicts:
+I didn't pick the following commits because they have too many conflicts:
 ```
 0ce96e9 target: msm8226: update dsi pll lock sequence
 abe9ad4 target: msm8226: update dsi pll enable sequence
