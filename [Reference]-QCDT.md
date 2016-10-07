@@ -10,6 +10,8 @@ LGE device trees have a fourth field for the LGE revision number.
 qcom,msm-id = <x z>;
 qcom,board-id = <y y'>;
 ```
+Oppo devices have two additional field in the board-id
+
 ## V3
 ```
 qcom,msm-id = <x z>;
