@@ -15,6 +15,24 @@ create_device /path/to/boot.img
 ```
 This command asks for a few information you'll have to enter then.
 
+### LK branch
+look at the [List of supported SOC's](https://github.com/efidroid/projectmanagement/wiki/%5BLK%5D-Merge-status) to check if you may have to use an alternative LK branch.
+
+In case of qcom/LA.BR add this to your config.ini:
+```
+LK_SOURCE = qcom/LA.BR
+```
+and create a file called efidroid.dependencies with the following contents:
+```
+[
+  {
+    "repository": "bootloader_lk",
+    "target_path": "bootloader/lk/qcom/LA.BR",
+    "branch": "qcom/LA.BR"
+  }
+]
+```
+
 ## configure build system for the new device
 ```
 lunch
