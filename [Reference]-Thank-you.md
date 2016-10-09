@@ -8,3 +8,5 @@ Many people helped me while realizing this project.
 
 * [Merlijn Wajer](https://github.com/MerlijnWajer)
   For 'libtracy' which I used as an inspiration, his help fixing bugs and for explaining the ptrace world to me
+
+* [Tomas Matejicek](http://www.slax.org/blog/18761-DynFileFS-2-0.html) I'm using my own DynFileFS implementation now but his idea was very useful.
