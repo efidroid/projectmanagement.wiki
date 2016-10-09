@@ -27,7 +27,9 @@
 # for multiboot
 [sepolicy-inject](https://bitbucket.org/joshua_brindle/sepolicy-inject)
 
-[selinux](https://github.com/SELinuxProject/selinux)
+[selinux](https://android.googlesource.com/platform/external/selinux)
+
+[pcre](https://android.googlesource.com/platform/external/pcre)
 
 [libfuse](https://github.com/libfuse/libfuse)
 
