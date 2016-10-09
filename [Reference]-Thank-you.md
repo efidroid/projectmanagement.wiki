@@ -13,4 +13,4 @@ Many people helped me while realizing this project.
   I'm using my own DynFileFS implementation now but his idea was very useful.
 
 * [Octavian Purdila](https://github.com/tavip)
-  For his help with fixing my lkl bugs and ofc creating the project in first place.
+  For his help with fixing my lkl bugs and ofc creating the lkl project in first place.
