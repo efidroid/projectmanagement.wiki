@@ -66,6 +66,11 @@ There are two different drivers and they can be selected from your device's lk_i
 The default one is `DISPLAY_2NDSTAGE` which relies on the stock bootloader having initialized the screen already.
 If that you doesn't work you can try `DISPLAY_2NDSTAGE_DTB` which uses information from your device's dt.img to initialize the screen. Of course, this only works if you device does use a device tree instead of classical atags.
 
+If all screen information in LK are correct but the screen still doesn't work, you are using the `DISPLAY_2NDSTAGE` driver and your device has a panel operating in command mode, then you can try to add the following option to your lk_inc.mk:
+```
+DEFINES += WITH_2NDSTAGE_DISPLAY_DMA_TRIGGER
+```
+
 If that still doesn't work for you, you can get in contact with others on [Slack](http://join-efidroid.rhcloud.com/) to discuss the problem.
 
 ## compile UEFI
