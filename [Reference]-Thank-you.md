@@ -9,4 +9,8 @@ Many people helped me while realizing this project.
 * [Merlijn Wajer](https://github.com/MerlijnWajer)
   For 'libtracy' which I used as an inspiration, his help fixing bugs and for explaining the ptrace world to me
 
-* [Tomas Matejicek](http://www.slax.org/blog/18761-DynFileFS-2-0.html) I'm using my own DynFileFS implementation now but his idea was very useful.
+* [Tomas Matejicek](http://www.slax.org/blog/18761-DynFileFS-2-0.html)
+  I'm using my own DynFileFS implementation now but his idea was very useful.
+
+* [Octavian Purdila](https://github.com/tavip)
+  For his help with fixing my lkl bugs and ofc creating the project in first place.
