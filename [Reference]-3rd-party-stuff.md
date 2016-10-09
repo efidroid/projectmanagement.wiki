@@ -54,6 +54,8 @@
 
 [crypto](https://github.com/omnirom/android_bootable_recovery/tree/android-7.0/crypto/lollipop)
 
+[tons of LK code](https://github.com/littlekernel/lk)
+
 # libaroma dependencies
 [libpng](https://android.googlesource.com/platform/external/libpng)
 
