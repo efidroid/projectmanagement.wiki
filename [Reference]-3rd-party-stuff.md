@@ -50,6 +50,8 @@
 
 [squirrel](https://github.com/albertodemichelis/squirrel)
 
+[crypto](https://github.com/omnirom/android_bootable_recovery/tree/android-7.0/crypto/lollipop)
+
 # libaroma dependencies
 [libpng](https://android.googlesource.com/platform/external/libpng)
 
