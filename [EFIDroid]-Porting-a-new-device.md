@@ -59,6 +59,8 @@ while your device is booted in NOUEFI mode and connected to your computer you ca
 finalize_device device/[VENDOR]/[CODENAME]
 ```
 
+**NOTE: at this point you have to delete the out-directory if you ever want to build the NOUEFI variant again (e.g. for testing)**
+
 ## Display driver
 There are two different drivers and they can be selected from your device's lk_inc.mk.
 The default one is `DISPLAY_2NDSTAGE` which relies on the stock bootloader having initialized the screen already.
