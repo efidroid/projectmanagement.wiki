@@ -2,3 +2,9 @@ Many people helped me while realizing this project.
 
 * [Travis Geiselbrecht](https://github.com/travisg)
   For explaining low level concepts and his help fixing bugs
+
+* [EDKII Maintainers](https://lists.01.org/mailman/listinfo/edk2-devel)
+  Many people on this mailing list helped me with all kinds of problems I had.
+
+* [Merlijn Wajer](https://github.com/MerlijnWajer)
+  For 'libtracy' which I used as an inspiration, his help fixing bugs and for explaining the ptrace world to me
