@@ -103,6 +103,6 @@ go through the [stability checklist](https://github.com/efidroid/projectmanageme
   }
 ]
 ```
-make sure you use the correct filename(the date part changes over time) and that the timestamp of the file you want to use is the highest in the file (in case you have multiple entries for some reason)
+make sure that you use the correct filename(the date part changes over time) and that the timestamp of the file you want to use is the highest in the file (in case you have multiple entries for some reason)
 - run `start_local_otaserver PORT`
 - open a root shell on your Android device and run `setprop efidroid.server_url "http://IP:PORT"`
