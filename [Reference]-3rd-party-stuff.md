@@ -24,6 +24,8 @@
 
 [lkl](https://github.com/lkl/linux)
 
+[realpath](https://sourceware.org/git/?p=glibc.git;a=blob;f=stdlib/canonicalize.c;h=58bb8de949bc8cc705de7c0840c859fed7b06c01;hb=fdfc9260b61d3d72541f18104d24c7bcb0ce5ca2)
+
 # for multiboot
 [sepolicy-inject](https://bitbucket.org/joshua_brindle/sepolicy-inject)
 
