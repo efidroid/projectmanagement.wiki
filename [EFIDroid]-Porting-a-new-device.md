@@ -98,10 +98,11 @@ go through the [stability checklist](https://github.com/efidroid/projectmanageme
 ```
 [
   {
-    "file": "https://IP:PORT/builds/motorola/condor/otapackage-20160825-motorola_condor.zip",
-    "timestamp": 1472114334
+    "file": "http://IP:PORT/builds/[VENDOR]/[DEVICE]/otapackage-20160825-[VENDOR]_[DEVICE].zip",
+    "timestamp": 0
   }
 ]
 ```
+make sure you use the correct filename(the date part changes over time) and that the timestamp of the file you want to use is the highest in the file (in case you have multiple entries for some reason)
 - run `start_local_otaserver PORT`
 - open a root shell on your Android device and run `setprop efidroid.server_url "http://IP:PORT"`
