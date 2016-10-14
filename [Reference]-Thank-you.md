@@ -1,7 +1,11 @@
-Many people helped me while realizing this project.
-
 * [Travis Geiselbrecht](https://github.com/travisg)
-  For explaining low level concepts and his help fixing bugs
+  For creating LK, explaining low level concepts to me and his help fixing bugs
+
+* [Qualcomm](https://www.qualcomm.com)
+  Qualcomm for Open Sourcing their LK fork
+
+* [Intel](http://intel.com)
+  For their opensource UEFI implementation
 
 * [EDKII Maintainers](https://lists.01.org/mailman/listinfo/edk2-devel)
   Many people on this mailing list helped me with all kinds of problems I had.
