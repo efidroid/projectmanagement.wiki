@@ -22,3 +22,5 @@
 * [Ahmad Amarullah](https://github.com/amarullz)
   for libaroma
 
+* [Xiaomi](http://www.mi.com/en)
+  for MI2 which has UART and an OpenSource bootloader
