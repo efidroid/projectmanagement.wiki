@@ -14,3 +14,7 @@ Many people helped me while realizing this project.
 
 * [Octavian Purdila](https://github.com/tavip)
   For his help with fixing my lkl bugs and ofc creating the lkl project in first place.
+
+* [Ahmad Amarullah](https://github.com/amarullz)
+  for libaroma
+
