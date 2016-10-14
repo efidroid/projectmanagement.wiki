@@ -5,7 +5,7 @@
   for Open Sourcing their LK fork
 
 * [Intel](http://intel.com)
-  for their opensource UEFI implementation
+  for their open source UEFI implementation
 
 * [EDKII Maintainers](https://lists.01.org/mailman/listinfo/edk2-devel)
   Many people on this mailing list helped me with all kinds of problems I had.
