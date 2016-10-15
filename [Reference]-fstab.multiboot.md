@@ -3,7 +3,7 @@ Even though this file uses Android's default fstab format it's not used by linux
 # Where and how is this fstab used?
 * Buildsystem: extract NVVARS partition and provide it to LK
 * EDK II: identify and load replacement images for uefi partitions
-* init.multiboot: validating multiboot.ini and preparing all multiboot partitions
+* multiboot_init: validating multiboot.ini and preparing all multiboot partitions
 * EFIDroid Installer: uses the fstab to install EFIDroid to the correct partitions
 
 # Contents
