@@ -26,4 +26,4 @@ abe9ad4 target: msm8226: update dsi pll enable sequence
 
 base: LA.BR.1.3.4-07410-8976.0/LA.BR.1.3.4_rb1.16
 
-supports: 8909, 8916/8939, 8956/8976 and 8952
+supports: 8909, 8916/8939, 8956/8976/8952
