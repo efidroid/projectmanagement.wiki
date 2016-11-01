@@ -54,7 +54,7 @@ show display information
 exit fastboot mode and go back to the menu
 
 ## oem screenshot
-Downloads screenshots previously taking using the power+volume down key combination. **needs fastbootwrapper**
+Downloads screenshots previously taken using the power+volume down key combination. **needs fastbootwrapper**
 
 ## oem getnvvar
 list EFIDroid's non-volatile storage variables
