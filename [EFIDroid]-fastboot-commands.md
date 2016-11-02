@@ -16,16 +16,16 @@ lists all available commands
 
 # LK
 
-## oem dump-atags
+## oem dump-atags [FILE]
 dumps the atags(legacy or fdt) that the stock bootloader generated for EFIDroid. **needs fastbootwrapper**
 
-## oem dump-mem
+## oem dump-mem ADDR LEN [FILE]
 dumps a memory range. **needs fastbootwrapper**
 
-## oem memfill
+## oem memfill ADDR SIZE
 fills a memory range with the specified byte value. This can be useful for testing LCD drivers.
 
-## oem dump-partitiontable
+## oem dump-partitiontable [qcom]
 prints the partition table of all internal or external storage devices supported by LK
 
 if you add the argument 'qcom' the table of Qualcomm's partition parser is shown, which only scans the first storage device(usually internal MMC)
@@ -53,11 +53,11 @@ show display information
 ## oem exit
 exit fastboot mode and go back to the menu
 
-## oem screenshot
+## oem screenshot [ID] [FILE]
 Downloads screenshots previously taken using the power+volume down key combination. **needs fastbootwrapper**
 
-## oem getnvvar
+## oem getnvvar [NAME]
 list EFIDroid's non-volatile storage variables
 
-## oem setnvvar
+## oem setnvvar [NAME] [VALUE]
 set a EFIDroid non-volatile storage variable
