@@ -1,3 +1,7 @@
+# device threads
+[4pda.ru (russian forum)](http://4pda.ru/forum/index.php?showtopic=605247&view=findpost&p=54970335)
+
+
 # chosen nodes
 ```
 chosen {
