@@ -1,4 +1,4 @@
-#### OnePlus One [oneplus/bacon](https://github.com/efidroid/device/tree/oneplus/bacon)):
+#### OnePlus One ([oneplus/bacon](https://github.com/efidroid/device/tree/oneplus/bacon)):
 [Vladimir Stolyarov](https://github.com/xakep666)
 
 #### Xiaomi MI2 ([xiaomi/aries](https://github.com/efidroid/device/tree/xiaomi/aries)):
