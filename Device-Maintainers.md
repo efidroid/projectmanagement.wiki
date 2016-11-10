@@ -1,14 +1,16 @@
+#### Moto E ([motorola/condor](https://github.com/efidroid/device/tree/motorola/condor)):
+[Michael Zimmermann](https://github.com/M1cha)
+
 #### OnePlus One ([oneplus/bacon](https://github.com/efidroid/device/tree/oneplus/bacon)):
 [Vladimir Stolyarov](https://github.com/xakep666)
+
+# unofficial
 
 #### Xiaomi MI2 ([xiaomi/aries](https://github.com/efidroid/device/tree/xiaomi/aries)):
 [Michael Zimmermann](https://github.com/M1cha)
 
 #### Xiaomi Mi3w ([xiaomi/cancro](https://github.com/efidroid/device/tree/xiaomi/cancro)):
 [Joey Rizzoli](https://github.com/jrizzoli)
-
-#### Moto E ([motorola/condor](https://github.com/efidroid/device/tree/motorola/condor)):
-[Michael Zimmermann](https://github.com/M1cha)
 
 #### Moto G ([motorola/falcon](https://github.com/efidroid/device/tree/motorola/falcon)):
 [Florian Molitorisz](https://github.com/sub77)
