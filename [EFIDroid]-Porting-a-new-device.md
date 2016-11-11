@@ -90,7 +90,6 @@ go through the [stability checklist](https://github.com/efidroid/projectmanageme
 
 
 ## local OTA server for using EFIDroid Manager with a new device
-- Enable the [optional manifest](https://github.com/efidroid/manifest#enabling-optional-manifest) and re-sync
 - add your device to `ota/devices.json`
 - run `make otapackage`
 - add a new device directory: `ota/[VENDOR]/[DEVICE]`
