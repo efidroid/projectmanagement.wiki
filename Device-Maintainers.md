@@ -1,3 +1,6 @@
+#### Fairphone 2 ([fairphone/fp2](https://github.com/efidroid/device/tree/fairphone/fp2)):
+[Luca Weiss](https://github.com/z3ntu)
+
 #### Moto E ([motorola/condor](https://github.com/efidroid/device/tree/motorola/condor)):
 [Michael Zimmermann](https://github.com/M1cha)
 
