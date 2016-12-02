@@ -4,6 +4,9 @@
 #### Moto E ([motorola/condor](https://github.com/efidroid/device/tree/motorola/condor)):
 [Michael Zimmermann](https://github.com/M1cha)
 
+#### Moto G 4G ([motorola/peregrine](https://github.com/efidroid/device/tree/motorola/peregrine)):
+[Josh Shippam](https://github.com/Dark98)
+
 #### OnePlus One ([oneplus/bacon](https://github.com/efidroid/device/tree/oneplus/bacon)):
 [Vladimir Stolyarov](https://github.com/xakep666)
 
