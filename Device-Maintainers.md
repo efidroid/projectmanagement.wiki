@@ -10,6 +10,10 @@
 #### OnePlus One ([oneplus/bacon](https://github.com/efidroid/device/tree/oneplus/bacon)):
 [Vladimir Stolyarov](https://github.com/xakep666)
 
+#### Vega Iron 2 ([pantech/ef63](https://github.com/efidroid/device/tree/pantech/ef63)):
+[Nguyễn Lý Hóa](https://github.com/hoalamha)
+[chautruongthinh](https://github.com/chautruongthinh)
+
 # unofficial
 
 #### Xiaomi MI2 ([xiaomi/aries](https://github.com/efidroid/device/tree/xiaomi/aries)):
