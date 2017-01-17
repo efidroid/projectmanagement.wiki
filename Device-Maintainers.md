@@ -12,6 +12,7 @@
 
 #### Vega Iron 2 ([pantech/ef63](https://github.com/efidroid/device/tree/pantech/ef63)):
 [Nguyễn Lý Hóa](https://github.com/hoalamha)
+
 [chautruongthinh](https://github.com/chautruongthinh)
 
 # unofficial
