@@ -17,9 +17,6 @@
 
 # unofficial
 
-#### Xiaomi MI2 ([xiaomi/aries](https://github.com/efidroid/device/tree/xiaomi/aries)):
-[Michael Zimmermann](https://github.com/M1cha)
-
 #### Xiaomi Mi3w ([xiaomi/cancro](https://github.com/efidroid/device/tree/xiaomi/cancro)):
 [Joey Rizzoli](https://github.com/jrizzoli)
 
@@ -28,3 +25,11 @@
 
 #### Moto G 2014 LTE ([motorola/thea](https://github.com/efidroid/device/tree/motorola/thea)):
 [Luca Stefani](https://github.com/luca020400)
+
+#### Xiaomi MI2 ([xiaomi/aries](https://github.com/efidroid/device/tree/xiaomi/aries)):
+[Michael Zimmermann](https://github.com/M1cha)
+
+#### Xiaomi Mi4c ([xiaomi/libra](https://github.com/efidroid/device/tree/xiaomi/libra)):
+[Michael Zimmermann](https://github.com/M1cha)
+
+#### Redmi Note 3 Pro ([xiaomi/kenzo](https://github.com/efidroid/device/tree/xiaomi/kenzo)):
