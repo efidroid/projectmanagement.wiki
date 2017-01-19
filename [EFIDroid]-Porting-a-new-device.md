@@ -41,7 +41,7 @@ while your device is booted in NOUEFI mode and connected to your computer you ca
 finalize_device device/[VENDOR]/[CODENAME]
 ```
 
-# cleanup and recompile LK
+## cleanup and recompile LK
 ```
 rm -Rf out/
 make -jX lk
