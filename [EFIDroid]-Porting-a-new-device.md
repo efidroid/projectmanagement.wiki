@@ -41,9 +41,16 @@ while your device is booted in NOUEFI mode and connected to your computer you ca
 finalize_device device/[VENDOR]/[CODENAME]
 ```
 
-**NOTE: at this point you have to delete the out-directory if you ever want to build the NOUEFI variant again (e.g. for testing)**
+# cleanup and recompile LK
+```
+rm -Rf out/
+make -jX lk
+```
+now you should be back to LK fastboot mode but with proper loading addresses.
+Also, you should see a linux logo on your screen with lots of log messages on top of it.
+If you don't you have to fix your display driver.
 
-## Display driver
+## Display driver (if it doesn't work)
 There are two different drivers and they can be selected from your device's lk_inc.mk.
 The default one is `DISPLAY_2NDSTAGE` which relies on the stock bootloader having initialized the screen already.
 If that you doesn't work you can try `DISPLAY_2NDSTAGE_DTB` which uses information from your device's dt.img to initialize the screen. Of course, this only works if you device does use a device tree instead of classical atags.
