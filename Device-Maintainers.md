@@ -7,6 +7,9 @@
 #### Moto G 4G ([motorola/peregrine](https://github.com/efidroid/device/tree/motorola/peregrine)):
 [Josh Shippam](https://github.com/Dark98)
 
+#### Nokia X2 ([nokia/ara](https://github.com/efidroid/device/tree/nokia/ara)):
+[yoAeroA00](https://github.com/yoAeroA00)
+
 #### OnePlus One ([oneplus/bacon](https://github.com/efidroid/device/tree/oneplus/bacon)):
 [Vladimir Stolyarov](https://github.com/xakep666)
 
