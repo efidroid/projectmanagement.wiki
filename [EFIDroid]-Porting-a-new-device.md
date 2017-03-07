@@ -30,7 +30,7 @@ The "X" stands for the number of jobs. A good value to use is the number of core
 If error messages get scrambled you should use the number 1.
 
 ## boot NOUEFI LK
-the previous command should produce a file called out/target/[vendor]/[codename]/lk.img which you can either flash or 'fastboot boot' to your device.
+the previous command should produce a file called out/device/[vendor]/[codename]/lk.img which you can either flash or 'fastboot boot' to your device.
 
 if everything went well you'll have your device in a custom fastboot state.
 
@@ -69,7 +69,7 @@ make -jX uefi
 ```
 
 ## boot UEFI
-the previous command should produce a file called out/target/[vendor]/[codename]/uefi_boot.img which you can either flash or 'fastboot boot' to your device.
+the previous command should produce a file called out/device/[vendor]/[codename]/uefi_boot.img which you can either flash or 'fastboot boot' to your device.
 
 if everything went well you'll see the UEFI UI and you're done porting.
 
