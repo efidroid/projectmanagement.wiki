@@ -23,9 +23,10 @@ https://github.com/M1cha/android_kernel_xiaomi_libra/commit/ca992e36c7b38d225353
 
 ****
 
-### 3. Graphical glitches e.g. at the bottom of the screen
+### 3. Graphical glitches e.g. at the bottom of the screen (especially on hi-res screens)
 
-* **Solution:** add the following to your config.ini: `LCD_VRAM_SIZE = 0x1000000`
+* **Cause:** EFIDroid allocates 8MB by default for the screen buffer. Your device's screen resolution is too high to fit inside 8MB.
+* **Solution:** increase LCD_VRAM_SIZE in your config.ini: e.g. `LCD_VRAM_SIZE = 0x1000000`
 
 ### 4. `no suitable device tree found` error pops up while booting
 
