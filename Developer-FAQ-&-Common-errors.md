@@ -21,3 +21,10 @@ when i select TWRP to flash a new ROM it does not boot into TWRP.. failure is: p
 https://github.com/M1cha/android_kernel_xiaomi_libra/commit/ca992e36c7b38d22535350381fed0ad841c97a0c
 * in case your kernel is very old, here's the full log for that file so you can compare: https://github.com/M1cha/android_kernel_xiaomi_libra/commits/cm-14.1/arch/arm64/kernel/ptrace.c
 
+****
+
+### 3. Graphical glitches e.g. at the bottom of the screen
+
+* **Solution:** add the following to your config.ini:
+LCD_VRAM_SIZE = 0x1000000
+
