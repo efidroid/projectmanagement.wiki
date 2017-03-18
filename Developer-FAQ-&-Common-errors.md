@@ -7,7 +7,7 @@ reboot to efidroid again! It will show you an error message which help you to id
 
 ### 1. efidroid boots but it unusable because of graphic issues
 
-* **Cause:** If you use DMA in your lk_inc.mk ( WITH_2NDSTAGE_DISPLAY_DMA_TRIGGER ) you may need to adjust the trigger delay
+* **Cause:** If you use DMA in your `lk_inc.mk` ( `WITH_2NDSTAGE_DISPLAY_DMA_TRIGGER` ) you may need to adjust the trigger delay
 * **Solution:** Increase the value in [target_display.c](https://github.com/efidroid/bootloader_lk/blob/common/shared/lib/2ndstage_display/target_display.c#L161)
 
 ****
@@ -26,5 +26,6 @@ https://github.com/M1cha/android_kernel_xiaomi_libra/commit/ca992e36c7b38d225353
 ### 3. Graphical glitches e.g. at the bottom of the screen
 
 * **Solution:** add the following to your config.ini:
+
 `LCD_VRAM_SIZE = 0x1000000`
 
