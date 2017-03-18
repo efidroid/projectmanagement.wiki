@@ -27,3 +27,6 @@ https://github.com/M1cha/android_kernel_xiaomi_libra/commit/ca992e36c7b38d225353
 
 * **Solution:** add the following to your config.ini: `LCD_VRAM_SIZE = 0x1000000`
 
+### 4. `no suitable device tree found` error pops up while booting
+
+* **Solution :** Add `DEVICE_PREFER_ATAGS_HWID := 1` in your `lk_inc.mk`
