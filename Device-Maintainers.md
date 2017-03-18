@@ -36,3 +36,6 @@
 [Michael Zimmermann](https://github.com/M1cha)
 
 #### Redmi Note 3 Pro ([xiaomi/kenzo](https://github.com/efidroid/device/tree/xiaomi/kenzo)):
+
+#### Samsung Galaxy Note 4 (SM-N910V) ([samsung/trltevzw](https://github.com/efidroid/device/tree/samsung/trltevzw)):
+[Kevin Abraham](https://github.com/abraha2d)
