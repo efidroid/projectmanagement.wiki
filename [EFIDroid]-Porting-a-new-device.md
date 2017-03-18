@@ -1,7 +1,7 @@
 ## Important note
 **At the moment, only devices with Qualcomm chipsets are supported. If you are a developer with another device AND you got a good way to debug(UART, JTAG, ...) please contact me so we can try to make it work.**
 
-# environment setup
+# Environment setup
 in case you haven't done so yet, run this command to setup your environment:
 ```
 source build/envsetup.sh
@@ -15,11 +15,11 @@ create_device /path/to/boot.img
 ```
 This command asks for a few information you'll have to enter then.
 
-## configure build system for the new device
+## Configure build system for the new device
 ```
 lunch
 ```
-and select your newly created device
+and select your newly created device. Also, select DEBUG in `build type:`, since it'll generate a lot of debug messages to easily track what went wrong.
 
 ## Compile NOUEFI variant of LK
 Now you can build LK with the following command:
@@ -29,25 +29,25 @@ make -jX lk
 The "X" stands for the number of jobs. A good value to use is the number of cores of your processor. (including virtual ones if you have Hyperthreading enabled).
 If error messages get scrambled you should use the number 1.
 
-## boot NOUEFI LK
+## Boot NOUEFI LK
 the previous command should produce a file called out/device/[vendor]/[codename]/lk.img which you can either flash or 'fastboot boot' to your device.
 
 if everything went well you'll have your device in a custom fastboot state.
 
-## update loading addresses
+## Update loading addresses
 while your device is booted in NOUEFI mode and connected to your computer you can run the following command to do so:
 
 ```
 finalize_device device/[VENDOR]/[CODENAME]
 ```
 
-## cleanup and recompile LK
+## Cleanup and recompile LK
 ```
 rm -Rf out/
 make -jX lk
 ```
 now you should be back to LK fastboot mode but with proper loading addresses.
-Also, you should see a linux logo on your screen with lots of log messages on top of it.
+Also, you should see a linux logo or your device's default splash on your screen with lots of log messages on top of it.
 If you don't you have to fix your display driver.
 
 ## Display driver (if it doesn't work)
@@ -62,13 +62,13 @@ DEFINES += WITH_2NDSTAGE_DISPLAY_DMA_TRIGGER
 
 If that still doesn't work for you, you can get in contact with others on [Slack](http://join-efidroid.rhcloud.com/) to discuss the problem.
 
-## compile UEFI
+## Compile UEFI
 Now you can build the whole project with the following command:
 ```
 make -jX uefi
 ```
 
-## boot UEFI
+## Boot UEFI
 the previous command should produce a file called out/device/[vendor]/[codename]/uefi_boot.img which you can either flash or 'fastboot boot' to your device.
 
 if everything went well you'll see the UEFI UI and you're done porting.
@@ -78,7 +78,7 @@ if everything went well you'll see the UEFI UI and you're done porting.
 go through the [stability checklist](https://github.com/efidroid/projectmanagement/wiki/%5BEFIDroid%5D-Device-port-stability-checklist)
 
 
-## local OTA server for using EFIDroid Manager with a new device
+## Local OTA server for using EFIDroid Manager with a new device
 - add your device to `ota/devices.json`
 - run `make otapackage`
 - add a new device directory: `ota/[VENDOR]/[DEVICE]`
@@ -94,3 +94,48 @@ go through the [stability checklist](https://github.com/efidroid/projectmanageme
 make sure that you use the correct filename(the date part changes over time) and that the timestamp of the file you want to use is the highest in the file (in case you have multiple entries for some reason)
 - run `start_local_otaserver PORT`
 - open a root shell on your Android device and run `setprop efidroid.server_url "http://IP:PORT"`
+
+
+## Creating a GitHub server for delivering unofficial releases
+If your build pass through all stability checks successfully, you can easily create a pull request for an official build. If it doesn't, and it won't in the first chance for most of the time, but you're certain to release the public beta, you'll need a server. You can easily use GitHub as your unofficial EFIDroid OTA server using the following steps : 
+
+1. Create a new folder named `git_ota` (you can call it whatever you want)
+2. Create the following directory structure : 
+```
+git_ota/ota/master
+```
+3. Add a new `devices.json` file in the root of `master` with only your device in it
+4. Copy your device folder from `efidroid/ota` and paste it in `git_ota/ota/master`
+5. Again create the following directory structure for storing your builds
+```
+git_ota/builds/[vendor]/[codename]
+```
+6. Copy the ota zip from `out/device/[vendor]/[codename]` to `git_ota/builds/[vendor]/[codename]`. It'll be named something like `otapackage-*-*.zip`
+7. Now create an empty repository in GitHub named `efidroid_ota` (again, you can call it whatever you want)
+8. Open `git_ota/ota/master/[vendor]/[codename]/info.json` and replace the file URL you set up in the previous step with the following
+```
+https://raw.githubusercontent.com/[your_github_username]/efidroid_ota/master/builds/[vendor]/[codename]/[ota_zipname].zip
+```
+9. Initialize and push your build repo in `git_ota` with the following commands
+```
+git init
+git add *
+git commit -m "First build"
+git remote add origin https://github.com/[your_username]/efidroid_ota.git
+git push -u origin master
+```
+You'll be asked for your username and passsword. Fill them up and voila, you've successfully set up an unofficial EFIDroid OTA server for your device.
+
+10. Open `/system/build.prop` in your device and add the following line to point to your unofficial server (you can also do `setprop` in every reboot, your wish)
+```
+efidroid.server_url=https://raw.githubusercontent.com/[your_username]/efidroid_ota/master
+```
+You're all done. Just tell your beta testers or users to do the above step to get your unofficial builds.
+
+11. When adding a new build, just copy the ota zip from `efidroid/out/device/[vendor]/[codename]` to `git_ota/builds/[vendor]/[codename]`, change the ota zip name in `git_ota/ota/master/[vendor]/[codename]/info.json` to the new zip, and do
+```
+git add *
+git commit -m "New build"
+git push
+```
+Your users will get the build delivered to their device automatically.
