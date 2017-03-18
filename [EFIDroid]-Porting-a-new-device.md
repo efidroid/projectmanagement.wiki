@@ -138,4 +138,4 @@ git add *
 git commit -m "New build"
 git push
 ```
-Your users will get the build delivered to their device automatically.
+Your users will get the build delivered to their device when they tap `Install` in EFIDroid Manager.
