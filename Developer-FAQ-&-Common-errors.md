@@ -7,6 +7,7 @@ reboot to efidroid again! It will show you an error message which help you to id
 * [1. efidroid boots but it unusable because of graphic issues](#1-efidroid-boots-but-it-unusable-because-of-graphic-issues)
 * [2. 64bit only: TWRP boot fails (ptrace error)](#2-64bit-only-twrp-boot-fails-ptrace-error)
 * [3. Graphical glitches e.g. at the bottom of the screen (especially on hi-res screens)](#3-graphical-glitches-eg-at-the-bottom-of-the-screen-especially-on-hi-res-screens)
+* [4. `no suitable device tree found` error pops up while booting](#4-no-suitable-device-tree-found-error-pops-up-while-booting)
 
 ****
 
