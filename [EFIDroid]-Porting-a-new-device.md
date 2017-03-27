@@ -32,7 +32,7 @@ If error messages get scrambled you should use the number 1.
 ## Boot NOUEFI LK
 the previous command should produce a file called out/device/[vendor]/[codename]/lk.img which you can either flash or 'fastboot boot' to your device.
 
-if everything went well you'll have your device in a custom fastboot state.
+if everything went well you'll have your device in a custom fastboot state. The device may look like it's stuck at the splash screen, but that's ok. The main thing to check is that your device is detected when you run `fastboot devices`.
 
 ## Update loading addresses
 while your device is booted in NOUEFI mode and connected to your computer you can run the following command to do so:
