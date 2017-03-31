@@ -18,6 +18,9 @@
 
 [chautruongthinh](https://github.com/chautruongthinh)
 
+#### Samsung Galaxy Note 4 Qualcomm ([samsung/trlte](https://github.com/abraha2d/device/tree/samsung/trlte)):
+[Kevin Abraham](https://github.com/abraha2d)
+
 # unofficial
 
 #### Xiaomi Mi3w ([xiaomi/cancro](https://github.com/efidroid/device/tree/xiaomi/cancro)):
@@ -36,6 +39,3 @@
 [Michael Zimmermann](https://github.com/M1cha)
 
 #### Redmi Note 3 Pro ([xiaomi/kenzo](https://github.com/efidroid/device/tree/xiaomi/kenzo)):
-
-#### Samsung Galaxy Note 4 Qualcomm ([samsung/trlte](https://github.com/abraha2d/device/tree/samsung/trlte)):
-[Kevin Abraham](https://github.com/abraha2d)
