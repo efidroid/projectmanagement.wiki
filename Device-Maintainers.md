@@ -37,5 +37,5 @@
 
 #### Redmi Note 3 Pro ([xiaomi/kenzo](https://github.com/efidroid/device/tree/xiaomi/kenzo)):
 
-#### Samsung Galaxy Note 4 Qualcomm (SM-N910V/T/G/P/W8/F) ([samsung/trlte](https://github.com/abraha2d/device/tree/samsung/trlte)):
+#### Samsung Galaxy Note 4 Qualcomm ([samsung/trlte](https://github.com/abraha2d/device/tree/samsung/trlte)):
 [Kevin Abraham](https://github.com/abraha2d)
