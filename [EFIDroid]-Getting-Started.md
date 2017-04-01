@@ -12,6 +12,7 @@ Add multilib to your pacman.conf and run
 ```
 pacman -S --needed iasl ruby base-devel xz cmake cpio git python2 gcc-multilib zlib zip curl
 ```
+Then install ```flex-git``` from the AUR
 
 
 # Downloading the Source
