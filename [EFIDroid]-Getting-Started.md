@@ -10,7 +10,7 @@ apt-get install acpica-tools autoconf autopoint bash bison build-essential bzip2
 ## Arch Linux
 Add multilib to your pacman.conf and run  
 ```
-pacman -S --needed iasl ruby base-devel xz cmake cpio git python2 gcc-multilib zlib zip curl
+pacman -S --needed iasl ruby base-devel xz cmake cpio git python2 gcc-multilib zlib zip curl bc
 ```
 Then install ```flex-git``` from the AUR
 
