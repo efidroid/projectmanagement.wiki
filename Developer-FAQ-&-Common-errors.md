@@ -1,4 +1,4 @@
-**This information is outdated because of the REWRITE.**
+# This information is outdated because of the REWRITE.
 ***
 
 # First of all
