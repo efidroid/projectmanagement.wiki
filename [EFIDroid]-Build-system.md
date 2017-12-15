@@ -12,7 +12,7 @@
 ### most important targets
 * **edk2:** make a bootable Android image with UEFI which can be flashed or sideloaded from fastboot
 
-** Type make help to get a full list of targets **
+**Type make help to get a full list of targets**
 
 ### cleanup targets
 You can add the clean or distclean suffix to most build targets to cleanup a target's build files.
