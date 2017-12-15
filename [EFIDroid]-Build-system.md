@@ -1,5 +1,4 @@
 ## Directory structure
-* **bootloader/** Base bootloaders
 * **build/** Build system
 * **device/[VENDOR]/[CODENAME]/** Device config
 * **modules/** userspace modules
@@ -8,12 +7,10 @@
 * **uefi/apps/** UEFI Apps
 * **uefi/edk2/** UEFI main code (Tianocore EDKII)
 * **uefi/edk2packages/** additional EDKII packages
-* **uefi/lkmodules/** additional LK modules
 
 ## Make targets
 ### most important targets
-* **uefi:** make a bootable Android image with UEFI which can be flashed or sideloaded from fastboot
-* **lk:** make a bootable Android image with LK which can be flashed or sideloaded from fastboot
+* **edk2:** make a bootable Android image with UEFI which can be flashed or sideloaded from fastboot
 
 ** Type make help to get a full list of targets **
 
