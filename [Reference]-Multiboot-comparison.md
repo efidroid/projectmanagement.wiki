@@ -6,4 +6,3 @@
 ## Disadvantages
 * Developers need more skills to add support for a new device
 * Currently, only Qualcomm devices are supported
-* No Touchscreen support
