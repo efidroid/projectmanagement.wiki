@@ -3,11 +3,9 @@
 
 [lns](http://tartarus.org/~simon-git/gitweb/?p=lns.git)
 
-[roomservice](https://github.com/CyanogenMod/android_build/blob/cm-13.0/tools/roomservice.py)
+[roomservice](https://github.com/LineageOS/android_vendor_lineage/blob/lineage-15.0/build/tools/roomservice.py)
 
-[dtbtool](https://github.com/CyanogenMod/android_device_qcom_common/tree/cm-13.0/dtbtool)
-
-[DTC](https://git.kernel.org/cgit/utils/dtc/dtc.git)
+[dtbtool](https://github.com/LineageOS/android_device_qcom_common/tree/lineage-15.0/dtbtool)
 
 [Python Tabulate](https://pypi.python.org/pypi/tabulate)
 
@@ -16,15 +14,15 @@
 
 [Tianocode EDK II](https://github.com/tianocore/edk2)
 
-[libaroma](https://github.com/aromadev/libaroma)
-
-[Linux kernel decompressors](https://github.com/torvalds/linux/tree/master/lib)
-
 [dosfstools](https://github.com/dosfstools/dosfstools)
 
 [lkl](https://github.com/lkl/linux)
 
 [realpath](https://sourceware.org/git/?p=glibc.git;a=blob;f=stdlib/canonicalize.c;h=58bb8de949bc8cc705de7c0840c859fed7b06c01;hb=fdfc9260b61d3d72541f18104d24c7bcb0ce5ca2)
+
+[crosstool-NG](http://crosstool-ng.github.io/)
+
+[QT5](https://www.qt.io/)
 
 # for multiboot
 [sepolicy-inject](https://bitbucket.org/joshua_brindle/sepolicy-inject)
@@ -48,22 +46,9 @@
 [parts of AOSP's recovery](https://android.googlesource.com/platform/bootable/recovery)
 
 # commonly used projects
-[inih](https://github.com/benhoyt/inih)
-
-[squirrel](https://github.com/albertodemichelis/squirrel)
-
 [crypto](https://github.com/omnirom/android_bootable_recovery/tree/android-7.0/crypto/lollipop)
 
 [tons of LK code](https://github.com/littlekernel/lk)
-
-# libaroma dependencies
-[libpng](https://android.googlesource.com/platform/external/libpng)
-
-[freetype2](http://git.savannah.gnu.org/cgit/freetype/freetype2.git)
-
-[jpeg](https://android.googlesource.com/platform/external/jpeg)
-
-[zlib](https://android.googlesource.com/platform/external/zlib)
 
 # fonts
 [Roboto](https://github.com/google/fonts/tree/master/apache/roboto)
