@@ -1,3 +1,6 @@
+**This information is outdated because of the REWRITE.**
+***
+
 # First of all
 
 If you cannot boot into efidroid or you try to do boot another ROM from within efidroid and it fails:
