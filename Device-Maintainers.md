@@ -1,3 +1,5 @@
+# unofficial
+
 #### Fairphone 2 ([fairphone/fp2](https://github.com/efidroid/device/tree/fairphone/fp2)):
 [Luca Weiss](https://github.com/z3ntu)
 
@@ -20,8 +22,6 @@
 
 #### Samsung Galaxy Note 4 Qualcomm ([samsung/trlte](https://github.com/abraha2d/device/tree/samsung/trlte)):
 [Kevin Abraham](https://github.com/abraha2d)
-
-# unofficial
 
 #### Xiaomi Mi3w ([xiaomi/cancro](https://github.com/efidroid/device/tree/xiaomi/cancro)):
 [Joey Rizzoli](https://github.com/jrizzoli)
