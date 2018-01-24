@@ -20,7 +20,7 @@
 
 [chautruongthinh](https://github.com/chautruongthinh)
 
-#### Samsung Galaxy Note 4 Qualcomm ([samsung/trlte](https://github.com/abraha2d/device/tree/samsung/trlte)):
+#### Samsung Galaxy Note 4/Edge Qualcomm variants ([samsung/trlte](https://github.com/abraha2d/device/tree/samsung/trlte)):
 [Kevin Abraham](https://github.com/abraha2d)
 
 #### Xiaomi Mi3w ([xiaomi/cancro](https://github.com/efidroid/device/tree/xiaomi/cancro)):
