@@ -39,3 +39,6 @@
 [Michael Zimmermann](https://github.com/M1cha)
 
 #### Redmi Note 3 Pro ([xiaomi/kenzo](https://github.com/efidroid/device/tree/xiaomi/kenzo)):
+
+#### LG G4 ([lge/g4](https://github.com/steadfasterX/efidroid_device_lge_g4)):
+[steadfasterX](https://github.com/steadfasterX/)
