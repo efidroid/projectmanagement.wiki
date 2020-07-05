@@ -1,4 +1,5 @@
-# This information is outdated because of the REWRITE.
+# This will probably not work because the project has been discontinued
+https://github.com/efidroid/projectmanagement/issues/152#issuecomment-562019779
 ***
 
 
